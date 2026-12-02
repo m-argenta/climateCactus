@@ -1,6 +1,6 @@
 ---
-date:
-title:
+date: 2026-10-28
+title: principios de la New European Bauhaus
 aliases:
 description:
 image:
@@ -14,3 +14,4 @@ stealth:
 draft: false
 ---
 
+_Work in progress._
