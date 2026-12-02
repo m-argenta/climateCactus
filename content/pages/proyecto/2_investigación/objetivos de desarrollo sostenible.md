@@ -1,6 +1,6 @@
 ---
-date:
-title: objetivos de desarrollo sostenible
+date: 2026-10-28
+title: Objetivos de Desarrollo Sostenible de la Unión Europea
 aliases:
 description:
 image:
@@ -14,3 +14,4 @@ stealth:
 draft: false
 ---
 
+_Work in progress._
