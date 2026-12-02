@@ -15,7 +15,7 @@ draft: false
 ---
 La bitácora hace un seguimiento al detalle de todo el trabajo que hemos llevado a cabo hasta ahora.
 
-## 2026
+## Septiembre 2026
 
 ### SEP 12
 - [[documentación]] y planificación
@@ -61,6 +61,8 @@ La bitácora hace un seguimiento al detalle de todo el trabajo que hemos llevado
 - continuamos trabajando sobre un kit de emergencia
 	- análisis de su [[ciclo de vida kit|ciclo de vida]] 
 
+## Octubre 2026
+
 ### OCT 02
 - [[escenarios 2050]] 
 	- breve resumen y reflexión sobre el informe
@@ -90,7 +92,79 @@ La bitácora hace un seguimiento al detalle de todo el trabajo que hemos llevado
 - versión estable y publicada del [[mapa de sistemas]] 
 
 ### OCT 21
-- [[presentación]] 
+- [[presentación]] de avances
+
+### OCT 28
+- [[checklist|requisitos del proyecto]]
+- [[briefing]] de diseño
+- tabla de proyección de [[tendencias]]
+
+## Noviembre 2026
+
+### NOV 03
+- generación de propuestas y creación de [[bocetos]] 
+	- propuesta 1
+	- propuesta 2
+
+### NOV 04
+- trasladamos la clase a [[bidimad26]]
+
+### NOV 09
+- generación de propuestas y creación de [[bocetos]] 
+	- propuesta 3
+	- propuesta 4
+
+### NOV 11
+- generación de propuestas y creación de [[bocetos]] 
+	- propuesta 5
+
+### NOV 18
+- evaluación de bocetos y [[co-creaciones]] 
+- definición de usuarios y creación de los [[user-persona]]
+
+### NOV 22
+- definición del [[sistema-v1|sistema base]]
+
+### NOV 24
+- planteamiento de la [[test-v1|prototipado v1 desarrollo y planteamiento (parte 1)]]
+
+### NOV 25
+- [[test-v1|prototipado v1: sesión de testeo (parte 2)]]
+
+### NOV 28
+- definición del [[user-journey|user journey]]
+- casos de estudio
+
+### NOV 30
+- [[feedback-v1|prototipado v1: feedback y conclusiones (parte 3)]]
+
+## Diciembre 2026
+
+### DIC 01
+- actualización de los [[checklist|requisitos del proyecto]]
+- actualización de la [[bitácora]]
+- investigación
+
+### DIC 02
+- actualización de los [[checklist|requisitos del proyecto]]
+
+---
+
+## Próximamente
+
+### DIC 09
+- prototipado v2: sesión de testeo
+
+### DIC 15
+- prototipado v3: presentación del proyecto y laboratorio de testeo
+
+### DIC 16
+- entrega final del proyecto
+
+
+
+
+
 
 
 
