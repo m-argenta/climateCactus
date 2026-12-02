@@ -1,6 +1,6 @@
 ---
-date:
-title:
+date: 2026-11-30
+title: "prototipado v1: feedback y conclusiones (parte 3)"
 aliases:
 description:
 image:

@@ -126,7 +126,7 @@ La bitácora hace un seguimiento al detalle de todo el trabajo que hemos llevado
 - definición del [[sistema-v1|sistema base]]
 
 ### NOV 24
-- planteamiento de la [[test-v1|prototipado v1 desarrollo y planteamiento (parte 1)]]
+- planteamiento de la [[sistema-v1|prototipado v1 desarrollo y planteamiento (parte 1)]]
 
 ### NOV 25
 - [[test-v1|prototipado v1: sesión de testeo (parte 2)]]

@@ -1,6 +1,6 @@
 ---
 date: 2026-11-22
-title:
+title: prototipado v1 desarrollo y planteamiento (parte 1)
 aliases:
 description:
 image:

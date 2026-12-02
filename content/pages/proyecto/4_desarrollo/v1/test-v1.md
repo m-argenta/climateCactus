@@ -1,6 +1,6 @@
 ---
-date:
-title:
+date: 2026-11-25
+title: "prototipado v1: sesión de testeo (parte 2)"
 aliases:
 description:
 image:
