@@ -21,8 +21,6 @@ Los requisitos del proyecto **Kit para la acción climática** que desarrollamos
 
 En la siguiente página se reúnen todos los requisitos para asegurar que el proyecto cumple con los objetivos de las fases 4 y 5  de desarrollo: acompañar el proyecto de una **memoria de desarrollo** que incluya **planificación estratégica** y sirva para **evaluar y validar** los resultados obtenidos.
 
-_Work in progress._
-
 ---
 
 ### Requisitos generales
@@ -91,7 +89,7 @@ La entrega final reúne los siguientes elementos.
 	- [ ] Embalajes para su almacenamiento y transporte
 - [ ] **Productos y componentes digitales**
 	- [ ] Artes finales 
-	- [ ] Identidad visual del proyecto
+	- [ ] Identidad visual del proyecto: manual de la marca
 	- [ ] Material informativo
 		- [ ] Instrucciones de uso y señalética
 - [ ] **Documentación / carpeta del estudio**
@@ -210,25 +208,36 @@ La entrega final reúne los siguientes elementos.
 				- [ ] Documentación del proceso de la fase de diseño a detalle
 			- [ ] Prototipado → Elementos funcionales para la realización de pruebas.
 				- [ ] Prototipo v1
+					- [ ] Una unidad del prototipo de calidad media a escala 1:1
 					- [ ] Documentación del proceso de testeo v1
 					- [ ] Matriz de feedback v1
 			- [ ] Release del diseño
 				- [ ] Prototipo v2
+					- [ ] Una unidad del prototipo de alta calidad a escala 1:1
 					- [ ] Documentación del proceso de testeo v2
 					- [ ] Matriz de feedback v2
-				- [ ] Service Journey → Plan de reutilización, reparación, actualización y asimilación del producto. 
+				- [ ] Service Journey → Plan de reutilización, reparación, actualización y asimilación del producto
+					- [ ] Buscar los puntos de contacto entre el user journey y el service journey
 				- [ ] Panel de comunicación
 				- [ ] Documentación del proceso de la fase de _release_ del diseño
 				- [ ] Entrega del _Metasistema del Proyecto (MSD Workbook)_
 			- [ ] Evaluación del diseño
 				- [ ] Prototipo v3 para el laboratorio de testeo
-					- [ ] Ficha del estudio para el laboratorio de testeo
-					- [ ] Ficha de feedback para el laboratorio de testeo
+					- [ ] Dos unidades del prototipo de máxima calidad a escala 1:1
+					- [ ] Plan de testeo: ¿de qué manera interactúan los usuarios con el kit durante las pruebas?
+					- [ ] Ficha de identificación del estudio para el laboratorio de testeo
+					- [ ] Fichas de feedback para el laboratorio de testeo, al menos 10, completadas por los usuarios
 					- [ ] Documentación gráfica del laboratorio de testeo
-				- [ ] Vídeo en formato `.mp4` / `.m4v` de entre 30 y 60 segundos para la comunicación del proyecto
+				- [ ] Vídeo en formato `.mp4` / `.m4v` de entre 30 y 60 segundos para la comunicación del proyecto, que ayude a visualizar la propuesta
 					- [ ] Código QR para acceder al vídeo
 				- [ ] Panel de comunicación del diseño en formato digital, `.pdf` tamaño A1
-				- [ ] Entrega de la documentación del proyecto en formato físico y digital `.pdf`
+					- [ ] Impresión del panel de comunicación en formato A1
+					- [ ] Impresión del panel de comunicación en formato A3
+				- [ ] Metasistema del kit de acción climática desarrollado
+					- [ ] Aproximación al sistema diseñado
+					- [ ] Ciclo vital del sistema diseñado
+					- [ ] Dinámica del sistema diseñado
+				- [ ] Entrega de la documentación del proyecto en formato físico, digital o _phygital_ (escoger uno)
 					- [ ] Bitácora
 						- [ ] Documentación de avances y resultados
 					- [ ] Registro de actividades → La participación en eventos relacionados con el diseño fuera del horario de clase se evalúa.
@@ -237,9 +246,18 @@ La entrega final reúne los siguientes elementos.
 						- [ ] Reporte de gastos
 						- [ ] Presupuestos
 						- [ ] Facturas
+				- [ ] Memoria del proyecto
+					- [ ] Sigue el modelo de guión especificado
+					- [ ] Incluye conclusiones, valoración personal del proceso y del resultado, autocrítica y oportunidades de mejora (a nivel individual)
+					- [ ] Versión impresa
+						- [ ] Impresión a color
+						- [ ] Encuadernación con anillas
+						- [ ] Tapas transparentes a ambos lados
+						- [ ] Insertos
+							- [ ] Versión impresa del mapa de sistemas
+							- [ ] Anexos: conclusiones de la sesión del día 15 de diciembre (porque se entrega el día 16 de diciembre y no da tiempo a incluirlos en la encuadernación)
 	- [ ] Presentación de infografías y esquemas
-		- [ ] Mantenimiento de un [Mural](https://www.mural.co/) de desarrollo al que se suben todos los trabajos por medio de un link con permisos de edición
+		- [ ] Mantenimiento de un [Mural](https://www.mural.co/) de desarrollo. Se mantiene durante el proyecto subiendo las diferentes entregas, y funciona como la parte digital de la memoria.
 		- [ ] Desarrollo de un [mapa de sistemas](https://climatecactus.margenta.art/static/cactus-graph/)
-			- [ ] Documentación del [[mapa de sistemas|proceso]] de desarrollo del mapa de sistemas
-
+			- [ ] Documentación del [[mapa de sistemas|proceso de desarrollo del mapa de sistemas]]
 

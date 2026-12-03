@@ -107,8 +107,8 @@ La bitácora hace un seguimiento al detalle de todo el trabajo que hemos llevado
 
 ### NOV 18
 - [[co-creaciones|evaluación de propuestas]]: problematización y selección
-	- kit de radio vecinal para la acción climática
--  ¿Quién es el [[user-persona|usuario]]?
+- desarrollo de un kit de radio vecinal 
+- ¿quién es el [[user-persona|usuario]]?
 
 ### NOV 22
 - desarrollo de un kit de radio vecinal: [[sistema-v1|sistema base]]
