@@ -1,6 +1,6 @@
 ---
 date: 2026-10-01
-title: escenarios 2050
+title: "escenarios 2050: estudiamos escenarios de futuro desde el diseño"
 aliases:
 description:
 image:
@@ -44,6 +44,6 @@ Cada decisión de diseño es una apuesta por un material, una forma de trabajo, 
 
 Esta capacidad del diseño de ayudarnos a imaginar y dar forma al futuro fue analizada por Anthony Dunne y Fiona Raby en _Speculative Design_ (2013). El diseño especulativo es adyacente al diseño crítico: trata de aprovechar nuestras metodologías y habilidades para materializar futuros posibles a través de objetos que pertenecen a _otras versiones del mundo_. El objetivo de estas creaciones es promover un diálogo que ayude a la sociedad a escoger los futuros más deseables de entre todos los futuros posibles. El objeto de diseño, desde su dimensión cultural, se usa para generar conversaciones que promuevan el cambio social.
 
-Si dejamos de lado esta parte más conceptual, teórica y relacionada con el significado, el diseño objetual aún guarda una estrecha relación con el futuro del planeta a largo plazo. En su dimensión física y material nos sirve para analizar y tratar de ampliar el ciclo de vida de los objetos y cada uno de los componentes y materiales que los forman. El diseño [[durabilidad, ¿por qué es importante diseñar productos resistentes?|duradero]], [[diseñar para el desmontaje y el reciclaje|modular]] y de calidad; el uso de componentes y [[diseñar productos para su reparación y actualización|técnicas estandarizados]] y la correcta documentación y categorización de los residuos nos acercan a los [[economía circular|modelos circulares de consumo]] de los que depende que podamos alcanzar futuros más deseables.
+Si dejamos de lado esta parte más conceptual, teórica y relacionada con el significado, el diseño objetual aún guarda una estrecha relación con el futuro del planeta a largo plazo. En su dimensión física y material nos sirve para analizar y tratar de ampliar el ciclo de vida de los objetos y cada uno de los componentes y materiales que los forman. El diseño [[durabilidad|duradero]], [[desmontaje y reciclaje|modular]] y de calidad; el uso de componentes y [[reparación y actualización|técnicas estandarizados]] y la correcta documentación y categorización de los residuos nos acercan a los [[economía circular|modelos circulares de consumo]] de los que depende que podamos alcanzar futuros más deseables.
 
 Pero también debemos reconocer que hay estructuras vigentes que limitan nuestra capacidad de agencia: normas, estándares, costes... es importante conocer el potencial impacto que tienen nuestras decisiones, pero el verdadero cambio trasciende a nuestra práctica: debe ser un cambio a nivel global de nuestro modelo social y económico.

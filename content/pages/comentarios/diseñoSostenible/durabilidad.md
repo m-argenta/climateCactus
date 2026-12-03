@@ -1,6 +1,6 @@
 ---
 date: 2026-09-15
-title:
+title: "sobre durabilidad: diseñar a prueba del paso del tiempo"
 aliases:
 description:
 image:

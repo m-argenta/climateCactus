@@ -1,6 +1,6 @@
 ---
 date: 2026-09-29
-title: ciclo de vida de un kit de emergencia
+title: análisis del ciclo de vida de un kit de emergencias
 aliases:
   - ciclo de vida
 description:

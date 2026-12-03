@@ -1,6 +1,6 @@
 ---
 date: 2026-11-28
-title:
+title: user journey
 aliases:
 description:
 image:

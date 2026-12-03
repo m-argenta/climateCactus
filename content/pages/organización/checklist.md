@@ -50,7 +50,7 @@ Los objetivos generales del proyecto y sus requisitos metodológicos definen las
 	- [ ] Se identifican usuarios principales, secundarios y agentes implicados, incluyendo condiciones de vulnerabilidad y accesibilidad.
 3. **Idear y desarrollar**
 	- [ ] Se seleccionan materiales y procesos de fabricación que responden a las necesidades del proyecto y tienen en cuenta su impacto climático.
-	- [ ] Se diseña teniendo en cuenta estándares de [[diseñar para el desmontaje y el reciclaje|desmontaje]] y [[diseñar productos para su reparación y actualización|reparación]] compatibles con el [[economía circular|diseño circular]].
+	- [ ] Se diseña teniendo en cuenta estándares de [[desmontaje y reciclaje|desmontaje]] y [[reparación y actualización|reparación]] compatibles con el [[economía circular|diseño circular]].
 	- [ ] Se mejora a lo largo de varias fases de prototipado, iteración y testeo, incorporando feedback del usuario.
 4. **Entregar y comunicar**
 	- [ ] Se entrega un kit validado, acompañado de documentación técnica, memoria de desarrollo, instrucciones, paneles informativos, vídeo descriptivo y se presenta mediante una exposición final.

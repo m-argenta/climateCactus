@@ -1,6 +1,6 @@
 ---
 date: 2026-11-28
-title:
+title: evaluación de propuestas y selección
 aliases:
   - co-creaciones
   - evaluación de bocetos y co-creaciones

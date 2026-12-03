@@ -1,6 +1,6 @@
 ---
 date: 2026-09-15
-title:
+title: diseñar productos para su posterior reparación y actualización
 aliases:
 description:
 image:

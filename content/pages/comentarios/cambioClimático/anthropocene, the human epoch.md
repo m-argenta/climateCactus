@@ -1,6 +1,6 @@
 ---
 date: 2026-09-19
-title: anthropocene, the human epoch
+title: "anthropocene, the human epoch: el impacto del extractivismo sobre la tierra"
 aliases:
 description:
 image:

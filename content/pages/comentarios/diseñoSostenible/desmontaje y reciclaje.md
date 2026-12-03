@@ -1,6 +1,6 @@
 ---
 date: 2026-09-15
-title: diseñar para el desmontaje y el reciclaje
+title: "desmontaje y reciclaje: parte del proceso de diseño"
 aliases:
 description:
 image:

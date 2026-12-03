@@ -1,6 +1,6 @@
 ---
 date: 2026-09-12
-title: documentación y back end
+title: planteamiento del proyecto y documentación
 aliases:
 description:
 image:

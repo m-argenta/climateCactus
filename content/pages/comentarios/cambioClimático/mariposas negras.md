@@ -1,6 +1,6 @@
 ---
 date: 2026-09-26
-title: mariposas negras
+title: "mariposas negras: empatizar vs analizar"
 aliases:
 description:
 image:

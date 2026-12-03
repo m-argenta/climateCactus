@@ -1,6 +1,6 @@
 ---
 date: 2026-09-15
-title: diseño, sostenibilidad y sistemas
+title: algunos apuntes sobre diseño, sostenibilidad y sistemas
 aliases:
 description:
 image:

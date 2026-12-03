@@ -18,122 +18,110 @@ La bitácora hace un seguimiento al detalle de todo el trabajo que hemos llevado
 ## Septiembre 2026
 
 ### SEP 12
-- [[documentación]] y planificación
-	- estudio de diseño [[climateCactus]] 
+- [[planteamiento]] y listado de documentos
+- nuestro estudio de diseño: [[climateCactus]] 
 
 ### SEP 15
-- resumen y comentario de diferentes vídeos
-	- [[diseño, sostenibilidad y sistemas]] 
-	- [[economía circular]] 
-	- [[diseñar productos para su reparación y actualización]] 
-	- [[durabilidad, ¿por qué es importante diseñar productos resistentes?]] 
-	- [[diseñar para el desmontaje y el reciclaje]] 
+- algunos apuntes sobre [[diseño, sostenibilidad y sistemas]] 
+- ¿qué es la [[economía circular]]?
+- diseñar productos para su posterior [[reparación y actualización]] 
+- sobre [[durabilidad]]: diseñar a prueba del paso del tiempo
+- [[desmontaje y reciclaje]]: parte del proceso de diseño
 
 ### SEP 16
-- taller [[taller dfd|design for dissasembly]]
-	- desmontaje de un aparato electrónico
-	- simulación de prototipado de nuevo diseño
-	- grabación de un vídeo explicativo
+- taller [[taller dfd|design for dissasembly]]: desmontaje y evaluación de componentes electrónicos presentes en un objeto. prototipado de un nuevo objeto que incorpore algunos de los componentes recuperados.
 
 ### SEP 19
-- _[[anthropocene, the human epoch]]_ 
-	- resumen y comentario sobre el documental
+- _[[anthropocene, the human epoch]]_: el impacto del extractivismo sobre la tierra
 
 ### SEP 22
-- [[podcast antropoceno|antropoceno, límites planetarios y cambio climático]] 
-	- investigación sobre los temas propuestos
-	- guión de un episodio de podcast
-	- producción del podcast
+- guión de un episodio de podcast sobre [[podcast antropoceno|antropoceno, límites planetarios y cambio climático]], tras investigar los temas propuestos
 
 ### SEP 23
-- empezamos a trabajar con un kit de emergencia
-	-  análisis de [[componentes kit|componentes y materiales]]
+- análisis de un kit de emergencias: [[componentes kit|componentes y materiales]] (parte 1)
 
 ### SEP 25
-- mapeo de conceptos teóricos
-	- primera versión del [[mapa de sistemas]] 
+- [[mapa de sistemas]]: visualización del [[metasystem|MSD]] v1
 
 ### SEP 26
-- [[mariposas negras]] 
-	- breve resumen y reflexión sobre la película
+- [[mariposas negras]]: empatizar vs analizar
 
 ### SEP 30
-- continuamos trabajando sobre un kit de emergencia
-	- análisis de su [[ciclo de vida kit|ciclo de vida]] 
+- análisis de un kit de emergencias: [[ciclo de vida kit|ciclo de vida]] (parte 2)
 
 ## Octubre 2026
 
 ### OCT 02
-- [[escenarios 2050]] 
-	- breve resumen y reflexión sobre el informe
+- [[escenarios 2050]]: estudiamos escenarios de futuro desde el diseño
 
 ### OCT  06
-- avances en el [[mapa de sistemas]]
+- [[mapa de sistemas]]: visualización del [[metasystem|MSD]] v2
 
 ### OCT 07
-- continuamos trabajando sobre un kit de emergencia
-	- estudio de la [[dinámica kit|dinámica y efectos]] del sistema diseñado
+- análisis de un kit de emergencias: [[dinámica kit|dinámica y efectos]] del sistema diseñado (parte 3)
 
 ### OCT 13
-- investigación sobre un [[eventos-climáticos]]
-- avances en el [[mapa de sistemas]]
+- investigación sobre [[eventos-climáticos|eventos climáticos]]
+	- incendios de Ávila y Madrid (julio 2026)
+	- DANA de Valencia (octubre 2024)
+- [[mapa de sistemas]]: visualización del [[metasystem|MSD]] v3
 
 ### OCT 14
-- huelga convocada por el [sindicato de estudiantes](https://sindicatodeestudiantes.net/index.php/noticias/movimiento-estudiantil/14-de-octubre-huelga-indefinida-madrid) con el fin de defender la educación pública
+- huelga convocada por el [sindicato de estudiantes](https://sindicatodeestudiantes.net/index.php/noticias/movimiento-estudiantil/14-de-octubre-huelga-indefinida-madrid) en defensa de la educación pública
 
 ### OCT 17
-- ¿qué podemos hacer para mejorar nuestro kit de emergencias?
-	- [[escenarios kit|escenarios de desarrollo sostenible]] 
+- generación de [[escenarios kit|escenarios de desarrollo sostenible]]: alternativas y propuestas para un kit de emergencias
 
 ### OCT 18
-- investigación sobre un [[eventos-climáticos]]
+- [[eventos-climáticos|investigación sobre eventos climáticos]]: los incendios de madrid y ávila en julio de 2026 y la DANA de Valencia en octubre de 2024
 
 ### OCT 20
-- versión estable y publicada del [[mapa de sistemas]] 
+- [[mapa de sistemas]]: visualización del [[metasystem|MSD]] v4
 
 ### OCT 21
-- [[presentación]] de avances
+- [[presentación]]: análisis e investigación
 
 ### OCT 28
-- [[checklist|requisitos del proyecto]]
-- [[briefing]] de diseño
-- tabla de proyección de [[tendencias]]
+- ¿cuáles son los [[checklist|requisitos del proyecto]]?
+- pasado, presente y futuro: proyección de [[tendencias]]
+- diseño de un kit para la acción climática: composición del [[briefing]] (parte 1)
 
 ## Noviembre 2026
 
 ### NOV 03
-- generación de propuestas y creación de [[bocetos]] 
-	- propuesta 1
-	- propuesta 2
+- diseño de un kit para la acción climática: [[bocetos|propuestas y bocetos]] (parte 2)
+	- sistema de orientación, búsqueda de personas y punto de encuentro
+	- panel de información colaborativo para población rural evacuada
 
 ### NOV 04
 - trasladamos la clase a [[bidimad26]]
 
 ### NOV 09
-- generación de propuestas y creación de [[bocetos]] 
-	- propuesta 3
-	- propuesta 4
+- diseño de un kit para la acción climática: [[bocetos|propuestas y bocetos]] (parte 2)
+	- kit de radio vecinal para la acción climática
+	- gestión pública y almacenamiento centralizado de kits de evacuación
 
 ### NOV 11
-- generación de propuestas y creación de [[bocetos]] 
-	- propuesta 5
+- diseño de un kit para la acción climática: [[bocetos|propuestas y bocetos]] (parte 2)
+	- sistema de visualización del estado del evento climático
 
 ### NOV 18
-- evaluación de bocetos y [[co-creaciones]] 
-- definición de usuarios y creación de los [[user-persona]]
+- [[co-creaciones|evaluación de propuestas]]: problematización y selección
+	- kit de radio vecinal para la acción climática
+-  ¿Quién es el [[user-persona|usuario]]?
 
 ### NOV 22
-- definición del [[sistema-v1|sistema base]]
+- desarrollo de un kit de radio vecinal: [[sistema-v1|sistema base]]
 
 ### NOV 24
-- planteamiento de la [[sistema-v1|prototipado v1 desarrollo y planteamiento (parte 1)]]
+- [[sistema-v1|prototipado v1: desarrollo y planteamiento (parte 1)]]
 
 ### NOV 25
 - [[test-v1|prototipado v1: sesión de testeo (parte 2)]]
 
 ### NOV 28
-- definición del [[user-journey|user journey]]
-- casos de estudio
+- desarrollo de un kit de radio vecinal: [[user-journey|user journey]]
+- investigación para un kit de radio vecinal: casos de estudio
 
 ### NOV 30
 - [[feedback-v1|prototipado v1: feedback y conclusiones (parte 3)]]
@@ -141,19 +129,28 @@ La bitácora hace un seguimiento al detalle de todo el trabajo que hemos llevado
 ## Diciembre 2026
 
 ### DIC 01
-- actualización de los [[checklist|requisitos del proyecto]]
-- actualización de la [[bitácora]]
-- investigación
+- actualización: [[bitácora]] y [[checklist|requisitos del proyecto]]
+- investigación para un kit de radio vecinal: interacción
 
 ### DIC 02
-- actualización de los [[checklist|requisitos del proyecto]]
+- actualización: [[bitácora]] y [[checklist|requisitos del proyecto]]
+
+### DIC 03
+- actualización: [[bitácora]] y [[checklist|requisitos del proyecto]]
+
 
 ---
 
 ## Próximamente
 
+### DIC 04
+- prototipado v2: desarrollo y planteamiento (parte 1)
+
 ### DIC 09
-- prototipado v2: sesión de testeo
+- prototipado v2: sesión de testeo (parte 2)
+
+### DIC 11
+- prototipado v2: feedback y conclusiones (parte 3)
 
 ### DIC 15
 - prototipado v3: presentación del proyecto y laboratorio de testeo
