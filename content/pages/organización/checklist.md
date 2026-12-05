@@ -23,241 +23,531 @@ En la siguiente página se reúnen todos los requisitos para asegurar que el pro
 
 ---
 
-### Requisitos generales
-Los requisitos generales delimitan el propio planteamiento de la idea de proyecto.
+# Documentación
+Documentación de desarrollo del proyecto.
 
-- [ ] Responde a la temática _diseño para la acción climática_ y va orientado a la adaptación, comunicación y resiliencia climática mediante el diseño.
-- [ ] Responde a un territorio, comunidad, situación climática y escenario de uso definidos que han sido previamente identificados y estudiados.
+### Lecturas del Metasystem Design
+
+### Ontología del Metasystem Design
+Cada estudio realizará un _Mapa de Sistemas_, ordenando 160 conceptos presentes en la teoría de la teoría MSD en un esquema en formato digital con versión física en tamaño A1. Para ordenar los términos correctamente es imprescindible completar las lecturas.
+
+- [x] **Mapa de Sistemas v1** (digital)
+- [x] **Mapa de Sistemas v2** (digital)
+- [x] **Mapa de Sistemas v3** (digital)
+	- [x] Versión impresa en tamaño A1
+
+### MURAL: Seguimiento del proyecto
+Durante el transcurso de la asignatura cada estudio mantendrá actualizado un Mural con la versión digital escaneada y actualizada de cada una de las fichas que completemos en formato físico. Este funcionará como versión digital de la memoria, permitiendo hacer un seguimiento de las entregas.
+
+- [x] Mantenimiento del MURAL del estudio
+
+### Carpeta del estudio
+Se puede entregar en formato físico, digital o _phygital_.
+
+- [x] **Declaración de integrantes y roles**
+- [x] **Plan de trabajo** → Asignación de tareas
+- [x] **Rúbricas de evaluación** → Para la comprobación de tareas
+- [/] **Bitácora** → Documenta todos los avances, cambios y resultados.
+- [Z] **Registro de actividades** → Los miembros del estudio recogerán pruebas de asistencia a cualquier evento relacionado con el diseño en el que participen **en su tiempo libre, fuera del horario de clase** durante los meses en que se desarrolla el proyecto y enviarán por correo un informe antes del 2 de Diciembre de 2026
+- [ ] **Reporte final de [[gastos]]**
+	- [ ] Catálogo de proveedores y presupuesto
+	- [ ] Facturas y documentación de costes
+
+# Actividades complementarias
+Asistencia a eventos y participación en talleres o actividades complementarias.
+
+### The Design Challenge MSD CoLab Podcast
+
+- [x] Podcast de 3 minutos
+- [x] Guión y bibliografía
+
+### Taller de minería urbana / DfD
+
+- [x] Documentación del proceso de desmontaje
+- [x] Chequeo DFD → evaluación de componentes
+- [x] Propuesta de diseño con componentes recuperados
+- [x] Prototipado rápido
+- [x] Vídeo explicativo de su funcionamiento
+
+### Taller de costura
+Los miembros del estudio se inscribirán en el taller de costura que se organiza en la facultad de Bellas Artes y capacita a los estudiantes a usar las máquinas de coser **en su tiempo libre, fuera del horario de clase**.
+
+- [Z] **Taller de costura** → participación y acreditación
+
+### Bienal Iberoamericana de Diseño
+Los miembros del estudio asistirán al taller organizado por el Foro Académico de Investigación el 4 de Noviembre de 2026 en Matadero Madrid (15:00 → 17:30 h), **durante el horario de clase**.
+
+- [x] **Bienal Iberoamericana de Diseño** → asistencia
+
+# Planteamiento
+Requisitos generales que delimitan la idea de proyecto.
+
+- [x] Responde a la temática _diseño para la acción climática_ y va orientado a la adaptación, comunicación y resiliencia climática mediante el diseño.
+- [X] Responde a un territorio, comunidad, situación climática y escenario de uso definidos que han sido previamente identificados y estudiados.
 
 ### Áreas de acción climática
 Responde a al menos dos.
 
-- [ ] Adaptación
-- [ ] Comunicación
-- [ ] Resiliencia
-- [ ] Observación, anticipación y alerta
-- [ ] Captura y almacenamiento de carbono
-- [ ] Mitigación
-
-### Objetivos y metodología
-Los objetivos generales del proyecto y sus requisitos metodológicos definen las diferentes fases de desarrollo.
-
-1. **Explorar y descubrir**
-	- [ ] Se identifican una serie de problemas, oportunidades y necesidades de diseño que pueden cumplirse por medio de productos, componentes, información y servicios.
-2. **Definir y reformular**
-	- [ ] Se identifican usuarios principales, secundarios y agentes implicados, incluyendo condiciones de vulnerabilidad y accesibilidad.
-3. **Idear y desarrollar**
-	- [ ] Se seleccionan materiales y procesos de fabricación que responden a las necesidades del proyecto y tienen en cuenta su impacto climático.
-	- [ ] Se diseña teniendo en cuenta estándares de [[desmontaje y reciclaje|desmontaje]] y [[reparación y actualización|reparación]] compatibles con el [[economía circular|diseño circular]].
-	- [ ] Se mejora a lo largo de varias fases de prototipado, iteración y testeo, incorporando feedback del usuario.
-4. **Entregar y comunicar**
-	- [ ] Se entrega un kit validado, acompañado de documentación técnica, memoria de desarrollo, instrucciones, paneles informativos, vídeo descriptivo y se presenta mediante una exposición final.
-5. **Evaluar y validar**
-	- [ ] Se justifica el proyecto mediante la documentación obtenida durante las fases de testeo, los informes de viabilidad y de impactos, los documentos de diseño que reflejan las mejoras incorporadas y la reflexión crítica sobre el propio proyecto.
+- [E] Mitigación
+- [E] Adaptación
+- [x] Comunicación
+- [x] Resiliencia
+- [E] Captura y almacenamiento de carbono
+- [x] Observación, anticipación y alerta
 
 ### Marcos compatibles
-El proyecto se desarrolla con conocimiento de los siguientes marcos, tratando de responder a los problemas que cada uno plantea.
+El proyecto se desarrolla con conocimiento de los siguientes marcos, tratando de responder a las necesidades que cada uno plantea.
 
-- [ ] Responde a los [[Escenarios 2050]] planteados por ARUP en 2016.
-	- [ ] Post-anthropocene
-	- [ ] Humans Inc.
-	- [ ] Greentocracy
-	- [ ] Extinction Express
-- [ ] Responde a los principios de la [[principios NEB|Nueva Bauhaus Europea]].
-	- [ ] Beautiful
-	- [ ] Sustainable
-	- [ ] Together
-- [ ] Responde a los [[objetivos de desarrollo sostenible|Objetivos de Desarrollo Sostenible]] de la Unión Europea.
-	- [ ] \#4 Quality education
-	- [ ] \#12 Responsible consumption
-	- [ ] \#13 Climate action
+#### Escenarios 2050
+El proyecto tiene en cuenta los [[Escenarios 2050]] planteados por ARUP en 2016, y es compatible con cualquiera de ellos.
+- [x] **Post-anthropocene** → 
+- [x] **Humans Inc.** → 
+- [x] **Greentocracy** → 
+- [x] **Extinction Express** → 
 
-### Contenidos de la entrega
-La entrega final reúne los siguientes elementos.
+#### New European Bauhaus
+El proyecto responde a los principios de la [[principios NEB|Nueva Bauhaus Europea]].
+- [ ] **Beautiful**
+- [x] **Sustainable**
+- [x] **Together**
 
-- [ ] **Diseño del sistema**
-	- [ ] Planificación y estrategia
-		- [ ] Presupuesto y listado de [[proveedores]]
-		- [ ] Protocolos de actuación
-		- [ ] Estrategia de comunicación
-	- [ ] Diseño de servicios 
-		- [ ] Reposición, mantenimiento y reparación
-		- [ ] Fin de vida del producto
-	- [ ] Evaluación e informe de impacto climático
-- [ ] **Productos y componentes físicos**
-	- [ ] Planos, despieces y documentación técnica
-	- [ ] Embalajes para su almacenamiento y transporte
-- [ ] **Productos y componentes digitales**
-	- [ ] Artes finales 
-	- [ ] Identidad visual del proyecto: manual de la marca
-	- [ ] Material informativo
-		- [ ] Instrucciones de uso y señalética
-- [ ] **Documentación / carpeta del estudio**
-	- [ ] [[Bitácora]]
-	- [ ] Catálogo de [[proveedores]]
-	- [ ] Informe y justificación de [[gastos]]
-	- [ ] Plan de trabajo
-		- [ ] Declaración de roles
-		- [ ] Plan de trabajo
-	- [ ] Memoria del proyecto
-		- [ ] [[podcast antropoceno|The Design Challenge MSD CoLab Podcast]]
-			- [ ] Podcast de 3 minutos
-			- [ ] Guión y bibliografía
-		- [ ] [[taller dfd|Práctica de minería urbana / DFD]]
-			- [ ] Documentación del proceso de desmontaje
-			- [ ] Chequeo DFD → evaluación de componentes
-			- [ ] Propuesta de diseño con componentes recuperados
-				- [ ] Prototipado rápido
-				- [ ] Vídeo explicativo de su funcionamiento
-		- [ ] Workbook MSD
-			- [ ] Aproximación al sistema diseñado
-				- [ ] Análisis descriptivo del kit estudiado
-				- [ ] Dimensiones del bienestar humano que satisface
-				- [ ] Dibujo de cada uno de sus componentes
-				- [ ] Listado de componentes
-					- [ ] Función
-					- [ ] Circularidad
-				- [ ] Materiales presentes en el kit
-					- [ ] Origen
-					- [ ] Toxicidad
-					- [ ] Ciclo de vida
-			- [ ] Ciclo vital del sistema diseñado → Una tabla que evalúa las fases de extracción, transformación, fabricación, ensamblaje, distribución y acceso, mantenimiento y reparación, actualización, desmontaje y desecho y asimilación del producto. En cada una de ellas, aporta información sobre:
-				- [ ] Entradas _(inputs)_
-				- [ ] Procesos unitarios
-				- [ ] Ubicaciones geográficas
-				- [ ] Agentes sociales implicados
-				- [ ] Servicios de los ecosistemas involucrados
-				- [ ] Salidas _(outputs)_
-				- [ ] Transporte
-			- [ ] Dinámica del sistema diseñado → Por cada una de las 10 fases del ciclo de vida del sistema diseñado que estamos analizando se aportan:
-				- [ ] 10 efectos, consecuencias o impactos
-					- [ ] Se evalúan en función de si son positivos, negativos o mixtos
-					- [ ] Se identifican patrones en los mismos
-				- [ ] Un plan de mejora que convierta los impactos negativos en positivos
-					- [ ] Se definen unos objetivos generales de mejora
-			- [ ] Escenarios de desarrollo sostenible _(2/persona)_ → Se prototipan escenarios de desarrollo sostenible en los que puedan implementarse versiones mejoradas del sistema analizado, incorporando las mejoras propuestas.
-				- [ ] Sketch descriptivo del sistema, sus componentes, funciones y relación entre ellos
-				- [ ] Por cada una de las 10 fases del ciclo de vida del producto, 3 acciones que supondrían una mejora.
-				- [ ] Por cada una de las 10 fases del ciclo de vida del producto, 3 impactos positivos derivados de las mejoras propuestas.
-		- [ ] Workbook MSDR → _Design Project Tools_
-			- [ ] Brief
-				- [ ] Escenarios 2050 → Se lista cada uno de ellos junto a sus principales características y problemáticas.
-				- [ ] Problema + Oportunidad
-					- [ ] Cada tipo de evento (incendio forestal, inundación, sequía) se define por medio de un caso concreto del que extraeremos generalizaciones.
-					- [ ] Escogemos un caso concreto que usar de _modelo genérico_ para el desarrollo de nuestro propio kit de emergencias.
-			- [ ] Tendencias → Análisis de los factores que rodean la gestión de la tipología de evento climático seleccionado a lo largo del tiempo en las siguientes dimensiones: personas, cultura, tecnología, materiales, producción, negocio, potencialmente otros. Estudio de su evolución y proyección a futuro.
-				- [ ] ¿Cómo era en el pasado?
-				- [ ] ¿Cómo es a día de hoy?
-				- [ ] ¿Cómo podría ser en el futuro?
-			- [ ] Bocetos del diseño base _(5/persona)_ → Cada una de las propuestas contiene los siguientes elementos:
-				- [ ] Nombre de la propuesta
-				- [ ] Objetivos, área de acción y visión utópica del sistema
-				- [ ] Concept sketch de sus componentes, estructura y dinámica
-				- [ ] Definición del sistema AEIOU:
-					- [ ] A / Actividades → Verbos en infinitivo que tienen que ver con el sistema (visualizar, aprender, orientar...).
-					- [ ] E / Entornos → Lugares de uso del sistema en cualquiera de sus fases (lugar y escenario de uso, zona de distribución, área de acción, lugares de reposición o servicio)
-					- [ ] I / Información → Informaciones necesarias para el uso del sistema o que se intercambian durante el uso del mismo.
-					- [ ] O / Objetos → Objetos que forman parte del sistema.
-					- [ ] U / Usuarios → Usuarios a los que va dirigido el sistema.
-			- [ ] Evaluación y co-creación de propuestas → Cada grupo de 5 personas reúne su conjunto de 25 propuestas y hace una selecciín inicial de 5 de ellas, para  evaluarlas en base a los siguientes factores:
-				- [ ] Complejidad de la propuesta
-				- [ ] Aspectos positivos
-				- [ ] Aspectos negativos
-				- [ ] Adherencia al brief de diseño
-				- [ ] Adherencia a los requisitos establecidos
-				- [ ] Viabilidad en el tiempo del que se dispone
-				- [ ] Viabilidad con el presupuesto del que se dispone
-				- [ ] Referencias de soluciones existentes similares
-				- [ ] ¿Cómo podrían mejorarse las soluciones existentes actualmente?
-			- [ ] Definición del sistema base
-				- [ ] Selección de la propuesta que desarrollará cada grupo
-				- [ ] Nombre de la propuesta
-				- [ ] Objetivos, área de acción y visión utópica del sistema
-				- [ ] Concept sketch de sus componentes, estructura y dinámica
-				- [ ] Definición del sistema AEIOU:
-					- [ ] A / Actividades → Verbos en infinitivo que tienen que ver con el sistema (visualizar, aprender, orientar...).
-					- [ ] E / Entornos → Lugares de uso del sistema en cualquiera de sus fases (lugar y escenario de uso, zona de distribución, área de acción, lugares de reposición o servicio)
-					- [ ] I / Información → Informaciones necesarias para el uso del sistema o que se intercambian durante el uso del mismo.
-					- [ ] O / Objetos → Objetos que forman parte del sistema.
-					- [ ] U / Usuarios → Usuarios a los que va dirigido el sistema.
-			- [ ] Definición de usuarios → Cada grupo identifica a un usuario-persona primario y a un usuario-persona secundario, y define, de cada uno:
-				- [ ] Su nombre y apellidos, género, edad, lugar de nacimiento y nacionalidad.
-				- [ ] Sus características demográficas: residencia, nivel de estudios, lugar de trabajo y relaciones personales.
-				- [ ] Su momento vital, situación actual y condiciones de vida.
-				- [ ] Sus necesidades y motivaciones generales, y las que tiene en el momento de uso del producto.
-				- [ ] Lo que piensa, siente, oye, dice, hace y ve.
-				- [ ] Su aspecto, mediante una imagen realista generada con Inteligencia Artificial usando el resto de datos definidos en la ficha. No se ofrecen alternativas al uso de Inteligencia Artificial y se evaluará si el resultado de la imagen se corresponde con la descripción dada en la ficha.
-			- [ ] Diseño a detalle → Versión final del sistema a detalle.
-				- [ ] Definición del sistema AEIOU:
-					- [ ] A / Actividades → Verbos en infinitivo que tienen que ver con el sistema (visualizar, aprender, orientar...).
-					- [ ] E / Entornos → Lugares de uso del sistema en cualquiera de sus fases (lugar y escenario de uso, zona de distribución, área de acción, lugares de reposición o servicio)
-					- [ ] I / Información → Informaciones necesarias para el uso del sistema o que se intercambian durante el uso del mismo.
-					- [ ] O / Objetos → Objetos que forman parte del sistema.
-					- [ ] U / Usuarios → Usuarios a los que va dirigido el sistema.
-				- [ ] Ciclo vital y dinámica del sistema a detalle → Impacto del sistema en cada una de las 10 fases del ciclo de vida del producto.
-				- [ ] User Journey → Interacciones del usuario con el sistema en las diferentes fases.
-				- [ ] Documentación técnica del proyecto.
-					- [ ] Artes finales
-					- [ ] Planos
-					- [ ] Listado de piezas
-					- [ ] Guías de construcción
-				- [ ] Paleta de materiales y procesos de fabricación para producción.
-					- [ ] Investigación de materiales y procesos de fabricación posibles
-					- [ ] Paleta final de materiales y procesos de fabricación seleccionados
-					- [ ] Diagramas de procesos de fabricación y documentación técnica relacionada con los procesos
-				- [ ] Documentación del proceso de la fase de diseño a detalle
-			- [ ] Prototipado → Elementos funcionales para la realización de pruebas.
-				- [ ] Prototipo v1
-					- [ ] Una unidad del prototipo de calidad media a escala 1:1
-					- [ ] Documentación del proceso de testeo v1
-					- [ ] Matriz de feedback v1
-			- [ ] Release del diseño
-				- [ ] Prototipo v2
-					- [ ] Una unidad del prototipo de alta calidad a escala 1:1
-					- [ ] Documentación del proceso de testeo v2
-					- [ ] Matriz de feedback v2
-				- [ ] Service Journey → Plan de reutilización, reparación, actualización y asimilación del producto
-					- [ ] Buscar los puntos de contacto entre el user journey y el service journey
-				- [ ] Panel de comunicación
-				- [ ] Documentación del proceso de la fase de _release_ del diseño
-				- [ ] Entrega del _Metasistema del Proyecto (MSD Workbook)_
-			- [ ] Evaluación del diseño
-				- [ ] Prototipo v3 para el laboratorio de testeo
-					- [ ] Dos unidades del prototipo de máxima calidad a escala 1:1
-					- [ ] Plan de testeo: ¿de qué manera interactúan los usuarios con el kit durante las pruebas?
-					- [ ] Ficha de identificación del estudio para el laboratorio de testeo
-					- [ ] Fichas de feedback para el laboratorio de testeo, al menos 10, completadas por los usuarios
-					- [ ] Documentación gráfica del laboratorio de testeo
-				- [ ] Vídeo en formato `.mp4` / `.m4v` de entre 30 y 60 segundos para la comunicación del proyecto, que ayude a visualizar la propuesta
-					- [ ] Código QR para acceder al vídeo
-				- [ ] Panel de comunicación del diseño en formato digital, `.pdf` tamaño A1
-					- [ ] Impresión del panel de comunicación en formato A1
-					- [ ] Impresión del panel de comunicación en formato A3
-				- [ ] Metasistema del kit de acción climática desarrollado
-					- [ ] Aproximación al sistema diseñado
-					- [ ] Ciclo vital del sistema diseñado
-					- [ ] Dinámica del sistema diseñado
-				- [ ] Entrega de la documentación del proyecto en formato físico, digital o _phygital_ (escoger uno)
-					- [ ] Bitácora
-						- [ ] Documentación de avances y resultados
-					- [ ] Registro de actividades → La participación en eventos relacionados con el diseño fuera del horario de clase se evalúa.
-						- [ ] Asistencia a [[bidimad26]] obligatoria el 4 de Noviembre de 2026
-					- [ ] Gestión de ingresos y gastos
-						- [ ] Reporte de gastos
-						- [ ] Presupuestos
-						- [ ] Facturas
-				- [ ] Memoria del proyecto
-					- [ ] Sigue el modelo de guión especificado
-					- [ ] Incluye conclusiones, valoración personal del proceso y del resultado, autocrítica y oportunidades de mejora (a nivel individual)
-					- [ ] Versión impresa
-						- [ ] Impresión a color
-						- [ ] Encuadernación con anillas
-						- [ ] Tapas transparentes a ambos lados
-						- [ ] Insertos
-							- [ ] Versión impresa del mapa de sistemas
-							- [ ] Anexos: conclusiones de la sesión del día 15 de diciembre (porque se entrega el día 16 de diciembre y no da tiempo a incluirlos en la encuadernación)
-	- [ ] Presentación de infografías y esquemas
-		- [ ] Mantenimiento de un [Mural](https://www.mural.co/) de desarrollo. Se mantiene durante el proyecto subiendo las diferentes entregas, y funciona como la parte digital de la memoria.
-		- [ ] Desarrollo de un [mapa de sistemas](https://climatecactus.margenta.art/static/cactus-graph/)
-			- [ ] Documentación del [[mapa de sistemas|proceso de desarrollo del mapa de sistemas]]
+#### Objetivos de Desarrollo Sostenible
+El proyecto responde a un mínimo de 3 [[objetivos de desarrollo sostenible|Objetivos de Desarrollo Sostenible]] de la Unión Europea, que deben ser los siguientes:
+
+- [x] **\#4 Quality education** → 
+- [x] **\#12 Responsible consumption** → 
+- [x] **\#13 Climate action** → 
+
+Además, opcionalmente, puede dar respuesta a otros:
+
+- [x] **\#10. Reduced inequalities** → 
+
+# Metodología y objetivos
+Los objetivos generales del proyecto y los requisitos metodológicos dan lugar a las diferentes fases de desarrollo. 
+
+### 1. Explorar y descubrir
+Se identifican una serie de problemas, oportunidades y necesidades de diseño que pueden cumplirse por medio de productos, componentes, información y servicios.
+
+### 2. Definir y reformular
+Se identifican usuarios principales, secundarios y agentes implicados, incluyendo condiciones de vulnerabilidad y accesibilidad.
+
+### 3. Idear y desarrollar
+Se diseña teniendo en cuenta estándares de [[desmontaje y reciclaje|desmontaje]] y [[reparación y actualización|reparación]] compatibles con el [[economía circular|diseño circular]]. Se mejora a lo largo de varias fases de prototipado, iteración y testeo, incorporando feedback del usuario. Se seleccionan materiales y procesos de fabricación que responden a las necesidades del proyecto y tienen en cuenta su impacto climático.
+
+### 4.  Entregar y comunicar
+Se entrega un kit validado, acompañado de documentación técnica, memoria de desarrollo, instrucciones, paneles informativos, vídeo descriptivo y se presenta mediante una exposición final.
+
+### 5. Evaluar y validar
+Se justifica el proyecto mediante la documentación obtenida durante las fases de testeo, los informes de viabilidad y de impactos, los documentos de diseño que reflejan las mejoras incorporadas y la reflexión crítica sobre el propio proyecto.
+
+# Memoria del proyecto
+
+- [ ] Entrega el día 16 de Diciembre de 2026
+
+### Guión de la memoria
+Se especifica un guión para la producción de la memoria de trabajo.
+
+- **Portada**
+	- Logo del proyecto
+	- Tipología del proyecto
+	- Nombres y apellidos de los integrantes del equipo
+	- Universidad / Facultad / Grado / Asignatura / Profesora
+- **Diseño y sistemas**
+	- El diseño y todo aquello que está interconectado (visualización de avances de mapa + mapa A1 plegado a A3 como anexo: no encuadernar el mapa sistémico).
+	- Derechos Humanos, Objetivos de Desarrollo Sostenible y New European Bauhaus. Código QR del episodio de podcast desarrollado.
+	- Urban Mining + DfD (Panel UM + Check List + Foto prototipo + QR del vídeo)
+- **Estudio de caso / estado del sistema**
+	- Portada
+	- Aproximación al estado diseñado
+	- Ciclo Vital del sistema diseñado
+	- Mapa de ubicación geográfica y transporte
+	- Dinámica del sistema diseñado (Efectos + Valoración + Estrategias)
+	- Escenarios de desarrollo sostenible del diseño (2 propuestas por integrante)
+	- Contraportada
+- **Definición del proyecto / briefing**
+	- Brief del proyecto
+	- Tendencias
+	- Requerimientos
+- **Desarrollo del proyecto / diseño base**
+	- Bocetos (5 propuestas por integrante)
+	- Co-creaciones (puesta en común de propuestas)
+	- Proceso → Sistema Base (Propósito + AEIOU + Concept sketch)
+	- Resultados → Sistema Base (Propósito + AEIOU + Concept sketch)
+	- UX Base / User persona + Mapa de empatía
+- **Desarrollo del proyecto / diseño a detalle**
+	- Proceso → Sistema a Detalle (Propósito + AEIOU + Concept sketch)
+	- Resultados → Sistema a Detalle (Propósito + AEIOU + Concept sketch)
+	- UX a detalle → User Journey Map (Proceso + Versión final)
+	- Investigación de materiales y procesos de fabricación
+	- Definición de materiales + Fichas técnicas + Muestras físicas
+	- Propuesta de materiales y procesos de fabricación alternativos
+	- Planos técnicos normalizados (conjunto + despiece + sistema europeo)
+	- Artes finales (impresión + desarrollos + acabados)
+	- Manuales y guías de construcción (especificaciones técnicas)
+	- Diagramas de secuencia de procesos de fabricación del kit
+	- Listado de piezas
+	- Prototipos → 1º versión (fotografía de producto: iluminación, escala, proporción)
+	- Testeo (documentación gráfica)
+	- Matriz de feedback
+- **Entrega del diseño / comunicación**
+	- Panel de comunicación del proyecto (imagen de referencia)
+	- Vídeo pitch del proyecto (con código QR para visualización)
+	- UX / Service Journey (proceso + versión final)
+	- Prototipos → 2º versión (fotografía de producto: iluminación, escala, proporción)
+	- Testeo (documentación gráfica)
+	- Prototipos → 3º versión (fotografía de producto: iluminación, escala, proporción)
+	- Laboratorio de testeo (documentación gráfica)
+	- Fichas de testeo / Feedback de usuario (mínimo 10)
+- **MSD del proyecto (formato A3)**
+	- MSD workbook del proyecto (portada + aproximación al sistema diseñado + ciclo vital + mapa de ubicación geográfica + dinámica del diseño / efectos + contraportada)
+- **Evaluación del diseño / valoración del proceso y resultados**
+	- Conclusiones (individual)
+	- Valoración crítica, autocrítica y constructiva del proceso y los resultados (individual)
+- **Contraportada**
+	- Nombre del proyecto + Lugar y fecha (MADRID SEP-DIC 2026)
+
+- [ ] Es imprescindible seguir el guión de organización / secuencia de la información para facilitar la comprensión del proceso y posterior consulta
+- [ ] La memoria del proyecto incluye todas las versiones del proceso, incluidas las corregidas y finales de cada entregable
+
+### Formato
+
+- [ ] Maquetación en InDesign o Affinity Publisher
+- [ ] Formato A3 digital .pdf
+- [ ] Versión impresa a tamaño A3
+	- [ ] Impresión a color
+	- [ ] Encuadernación con anillas
+	- [ ] Tapas transparentes en ambas caras
+
+#### Anexos
+Los siguientes elementos no forman parte de la encuadernación pero deben incluirse de alguna forma junto a la memoria.
+
+- [x] **Mapa de sistemas A1**
+- [ ] **Panel A1**
+- [ ] **Panel A3**
+- [ ] **Prototipos**
+- [ ] **Fichas del laboratorio de testeo** y otras conclusiones de la sesión de testeo del día 15 de Diciembre de 2026 (porque la entrega final de la memoria encuadernada e impresa es el día 16 de Diciembre de 2026)
+
+**Documentación que no forma parte de la memoria** y se puede entregar en formato digital, físico (aparte) o _phygital_. Versiones impresas (opcionales):
+- [ ] Bitácora
+- [ ] Gestión de gastos y facturas
+
+### MSD Workbook: Análisis de un kit existente
+
+#### Aproximación al sistema diseñado
+
+- [x] Descripción del kit estudiado
+- [x] Dimensiones del bienestar humano que satisface
+- [x] Sketch de los componentes del sistema
+- [x] Listado de componentes
+	- [x] Función
+	- [x] Circularidad
+- [x] Listado de materiales presentes en el kit
+	- [x] Origen
+	- [x] Toxicidad
+	- [x] Ciclo de vida
+
+#### Ciclo de vida del sistema diseñado
+Descripción en detalle de cada una de las fases del ciclo vital del sistema.
+
+- [x] **1. Extracción de materia prima** →
+- [x] **2. Transformación en materiales** →
+- [x] **3. Fabricación de componentes** →
+- [x] **4. Ensamblaje de componentes** →
+- [x] **5. Distribución y acceso** →
+- [x] **6. Instalación y uso** →
+- [x] **7. Mantenimiento y reparación** →
+- [x] **8. Actualización** →
+- [x] **9. Desmontaje y desecho** →
+- [x] **10. Asimilación** →
+
+De cada una de las fases, se listarán:
+- **Entradas _(inputs)_** → 
+- **Procesos unitarios** → 
+- **Ubicaciones geográficas** → 
+- **Agentes sociales** → 
+- **Servicios de los ecosistemas** → 
+- **Salidas _(outputs)_** → 
+- **Transporte** → 
+
+#### Dinámica del sistema diseñado
+Un análisis de los efectos, consecuencias o impactos que tienen las diferentes fases del ciclo de vida del producto sobre los ecosistemas.
+
+- [x] **Listar 10 efectos, consecuencias o impactos** en cada una de las 10 fases del ciclo del producto (100 en total)
+- [x] **Evaluación de los efectos** en función de si son positivos, negativos, o neutrales/mixtos
+- [x] **Identificación de patrones**: ¿cuáles son los efectos que más se repiten?
+- [x] **Desarrollo de un plan de mejora** que convierta cada uno de los impactos negativos en un impacto positivo
+- [x] **Definición de objetivos generales** que contribuyan a mejorar el impacto del producto sobre los ecosistemas
+
+#### Desarrollo de escenarios sostenibles
+Cada integrante del estudio prototipa 2 escenarios de desarrollo sostenible que incorporen una combinación diferente de los cambios propuestos.
+
+- [x] **Escenario A**
+	- [x] **Propuesta de acciones de mejora**: 3 por cada una de las 10 fases del ciclo de vida del producto (30 en total)
+	- [x] **Impacto positivo**: 3 por cada una de las 10 fases del ciclo de vida del producto (30 en total)
+	- [x] **Sketch descriptivo** del sistema, sus componentes, funciones y relación entre ellos
+- [x] **Escenario B**
+	- [x] **Propuesta de acciones de mejora**: 3 por cada una de las 10 fases del ciclo de vida del producto (30 en total)
+	- [x] **Impacto positivo**: 3 por cada una de las 10 fases del ciclo de vida del producto (30 en total)
+	- [x] **Sketch descriptivo** del sistema, sus componentes, funciones y relación entre ellos
+
+## Sistema diseñado
+
+### MSDR Workbook: _Design Project Tools_
+
+#### BRIEF
+
+- [x] **Problemas y oportunidades** → Cada tipo de evento (incendio forestal, inundación, sequía) se define por medio de un caso concreto del que extraeremos generalizaciones
+- [x] **Selección** → De cada tipo de evento climático, escogemos un caso concreto que usar de _modelo genérico_ para el desarrollo de nuestro propio kit de emergencias
+- [x] **Justificación**
+	- [x] **Escenarios 2050**
+	- [x] **Objetivos de Desarrollo Sostenible**
+	- [x] **Valores de la New European Bauhaus**
+- [x] **Sistema AEIOU** → ¿A qué debe dar respuesta la propuesta, y cuál es su propósito, función, entorno de uso y contexto?
+	- [x] **Actividades/Acciones** →
+	- [x] **Entornos/Espacios** →
+	- [x] **Informaciones** →
+	- [x] **Objetos** →
+	- [x] **Usuarios** →
+
+#### Proyección de tendencias
+Análisis de los factores que rodean la gestión de la tipología de evento climático seleccionado a lo largo del tiempo en las siguientes dimensiones: personas, cultura, tecnología, materiales, producción, negocio, otros.
+
+- [x] ¿Cómo se gestionaba en el pasado?
+- [x] ¿Cómo ha evolucionado su gestión hasta la actualidad?
+- [x] ¿Cómo imaginamos que podría evolucionar de cara al futuro?
+
+#### Bocetado de propuestas
+Cada integrante del estudio desarrolla 5 propuestas de kit de emergencia climática y las presenta en forma de hojas de boceto. 
+
+- [x] **Propuesta 1**
+	- [x] Objetivos, área de acción y _visión utópica del sistema_
+	- [x] _Concept sketch_ de sus componentes, estructura y dinámica
+	- [x] Definición de la propuesta a través del sistema AEIOU
+- [x] **Propuesta 2**
+	- [x] Objetivos, área de acción y _visión utópica del sistema_
+	- [x] _Concept sketch_ de sus componentes, estructura y dinámica
+	- [x] Definición de la propuesta a través del sistema AEIOU
+- [x] **Propuesta 3**
+	- [x] Objetivos, área de acción y _visión utópica del sistema_
+	- [x] _Concept sketch_ de sus componentes, estructura y dinámica
+	- [x] Definición de la propuesta a través del sistema AEIOU
+- [x] **Propuesta 4**
+	- [x] Objetivos, área de acción y _visión utópica del sistema_
+	- [x] _Concept sketch_ de sus componentes, estructura y dinámica
+	- [x] Definición de la propuesta a través del sistema AEIOU
+- [x] **Propuesta 5**
+	- [x] Objetivos, área de acción y _visión utópica del sistema_
+	- [x] _Concept sketch_ de sus componentes, estructura y dinámica
+	- [x] Definición de la propuesta a través del sistema AEIOU
+
+#### Sistema AEIOU
+Cada una de las propuestas se define por medio del sistema AEIOU.
+
+- **Actividades** → Verbos en infinitivo que tienen que ver con el sistema (visualizar, aprender, orientar...)
+- **Entornos** → Entornos → Lugares de uso del sistema en cualquiera de sus fases (lugar y escenario de uso, zona de distribución, área de acción, lugares de reposición o servicio)
+- **Informaciones** → Informaciones necesarias para el uso del sistema o que se intercambian durante el uso del mismo
+- **Objetos** → Objetos que forman parte del sistema o que interactúan con el sistema
+- **Usuarios** → Usuarios a los que va dirigido el sistema
+
+#### Consideración de propuestas
+Una vez cada estudio ha reunido 5 propuestas por integrante (25 propuestas en un estudio estándar de 5 personas), es necesario evaluar las propuestas para descartar posibilidades, priorizar vías de acción y generar alternativas híbridas.
+
+- [x] Reducción del número de propuestas hasta una selección inicial de 5
+
+#### Evaluación de propuestas
+Cada una de las 5 propuestas finales se evaluará en base a los parámetros definidos por la ficha de co-creaciones, elaborando un informe que espeficifa, de cada una de ellas:
+
+- [x] Nivel de complejidad
+- [x] Aspectos positivos
+- [x] Aspectos negativos
+- [x] Adherencia al brief de diseño
+- [x] Adherencia a los requisitos del proyecto
+- [x] Viabilidad en el tiempo del que se dispone
+- [x] Compatibilidad con el presupuesto disponible
+- [x] Referencias de soluciones existentes similares
+- [x] Valor diferencial con respecto a soluciones existentes
+
+#### Sistema base
+Una vez consideradas las propuestas, definiremos el sistema base. Este puede originar del desarrollo en profundidad de uno de los bocetos o surgir del intercambio de ideas y conclusiones de la fase de evaluación.
+
+- [x] Nombre de la propuesta
+- [x] Objetivos, área de acción y _visión utópica del sistema_
+- [x] _Concept sketch_ de sus componentes, estructura y dinámica
+- [x] Definición de la propuesta a través del sistema AEIOU
+	- [x] **Actividades**
+	- [x] **Entornos**
+	- [x] **Informaciones**
+	- [x] **Objetos**
+	- [x] **Usuarios**
+
+#### Usuarios y _user-persona_
+Una vez definido el sistema base, cada estudio debe crear dos _user-persona_ que representen un modelo de _usuario primario_ y un modelo de _usuario secundario_.
+
+- [x] **_User-persona_ primario**
+	- [x] Nombre, apellidos, género y edad
+	- [x] Lugar de residencia, lugar de nacimiento y nacionalidad
+	- [x] Nivel de estudios y profesión o lugar de trabajo
+	- [x] Situación actual, condiciones de vida y relaciones personales
+	- [x] Necesidades y motivaciones generales
+	- [x] Necesidades y motivaciones en relación al uso del producto
+	- [x] ¿Qué piensa, siente, oye, dice, hace y ve?
+	- [Z] **¿Cuál es su aspecto físico?** → Con los datos definidos anteriormente, generar una imagen realista con herramientas de Inteligencia Artificial
+
+- [x] **_User-persona_ secundario**
+	- [x] Nombre, apellidos, género y edad
+	- [x] Lugar de residencia, lugar de nacimiento y nacionalidad
+	- [x] Nivel de estudios y profesión o lugar de trabajo
+	- [x] Situación actual, condiciones de vida y relaciones personales
+	- [x] Necesidades y motivaciones generales
+	- [x] Necesidades y motivaciones en relación al uso del producto
+	- [x] ¿Qué piensa, siente, oye, dice, hace y ve?
+	- [Z] **¿Cuál es su aspecto físico?** → Con los datos definidos anteriormente, generar una imagen realista con herramientas de Inteligencia Artificial
+	
+#### Sistema al detalle
+Versión final de la definición de la idea de propuesta.
+
+- [ ] Nombre de la propuesta
+- [ ] Objetivos, área de acción y _visión utópica del sistema_
+- [ ] _Concept sketch_ de sus componentes, estructura y dinámica
+- [ ] Definición de la propuesta a través del sistema AEIOU
+	- [ ] **Actividades**
+	- [ ] **Entornos**
+	- [ ] **Informaciones**
+	- [ ] **Objetos**
+	- [ ] **Usuarios**
+
+#### _User Journey_
+Interacciones del usuario con el sistema en las diferentes fases _(key stages)_.
+
+- [ ] **Aware/Discover** → ¿Cómo llega el usuario a encontrar el producto?
+- [ ] **Join/Acceso** → ¿Cómo accede el usuario al producto?
+- [ ] **Pre** → Antes de comenzar a usar el producto
+- [ ] **Use** → Durante el uso del producto
+- [ ] **Post** → Al terminar de usar el producto
+- [ ] **Service** → Servicios a los que puede acceder después del uso
+- [ ] **Engagement** → Ciclo de compromiso
+
+**En cada una de las fases de uso se pueden preveer:**
+- **Actividades/Acciones** → verbos en infinitivo
+- **Entornos/Espacios** → lugares en los que tiene lugar
+- **Informaciones** → necesarias o que se obtienen o intercambian durante el uso
+- **Objetos** → relacionados, presentes o necesarios
+- **Personas** → interacciones y agentes implicados
+- **Escenarios de uso** → descripción del contexto
+- **Pensamientos** → problemas y motivaciones del usuario
+- **Sentimientos** → preocupaciones y reacciones del usuario
+- **Experiencia** → evolución de la experiencia
+
+#### _Service Journey_
+Plan de reutilización, reparación, actualización y asimilación del producto, teniendo en cuenta los diferentes puntos de contacto entre el _user journey_ y el _service journey_.
+
+- [ ] **Aware/Discover** → ¿Cómo llega el usuario a encontrar el servicio?
+- [ ] **Join/Acceso** → ¿Cómo accede el usuario al servicio?
+- [ ] **Use** → Ciclo primario de funcionalidad del sistema
+- [ ] **Re-Use** → Ciclo alternativo de funcionalidad del sistema
+- [ ] **Repair** → Servicios de reparación del sistema
+- [ ] **Update** → Formas de actualización del sistema
+- [ ] **End** → Fin del ciclo de vida útil del sistema
+
+**En cada una de las fases de uso se pueden preveer:**
+- **Actividades/Acciones** → verbos en infinitivo
+- **Entornos/Espacios** → lugares en los que tiene lugar
+- **Informaciones** → necesarias o que se obtienen o intercambian durante el uso
+- **Objetos** → relacionados, presentes o necesarios
+- **Escenarios de servicio** → descripción del contexto
+- **Procesos INTERNOS de soporte** → ???
+- **Procesos EXTERNOS de soporte** → ???
+
+### Documentación
+
+- [ ] Documentación del proceso de la fase de _diseño a detalle_
+- [ ] Documentación del proceso de la fase de _release_
+- [ ] Documentación del desarrollo del laboratorio de testeo
+
+#### Especificaciones técnicas
+
+- [ ] Presupuesto y desglose de costes
+- [ ] Listado de componentes y catálogo de [[proveedores]]
+
+#### Ciclo de vida
+
+- [ ] Plan de reposición, mantenimiento y reparación
+- [ ] Plan de gestión del fin de la vida útil del producto
+	- [ ] Opciones de reutilización
+	- [ ] Manuales de desmontaje
+	- [ ] Mecanismos de disposición
+
+#### Evaluación e informe de impacto climático
+Utilizaremos las herramientas del Metasistema para analizar el impacto del kit climático diseñado.
+
+- [ ] Aproximación al sistema diseñado
+- [ ] Ciclo vital del sistema diseñado
+- [ ] Dinámica del sistema diseñado
+
+#### Protocolos de actuación
+
+- [ ] **Protocolo de actuación** → Uso cotidiano
+- [ ] **Protocolo de actuación** → En caso de emergencia climática
+
+
+### Diseño y fabricación
+
+- [ ] Artes finales
+- [ ] Instrucciones de uso y señalética
+- [ ] Embalaje para su almacenamiento y transporte
+- [ ] Planos, despieces y documentación técnica
+- [ ] Materiales y procesos de fabricación
+	- [ ] Investigación sobre materiales y procesos
+	- [ ] Paleta de materiales y procesos seleccionados
+	- [ ] Diagramas de procesos de fabricación seleccionados
+	- [ ] Documentación técnica de los procesos
+
+### Prototipado v1
+
+- [ ] Un prototipo de calidad media a escala 1:1
+- [ ] Documentación del proceso de testeo, 25 de Noviembre de 2026
+- [ ] Matriz de feedback
+
+### Prototipado v2
+
+- [ ] Un prototipo de calidad alta a escala 1:1
+- [ ] Documentación del proceso de testeo, 9 de Diciembre de 2026
+- [ ] Matriz de feedback
+
+### Prototipado v3
+
+- [ ] Dos prototipos de máxima calidad a escala 1:1
+
+### Estrategia de comunicación
+
+- [ ] Identidad visual del proyecto: manual de la marca
+- [ ] Materiales promocionales e informativos
+
+#### Fotografías de producto
+El panel de comunicación debe incluir fotografías o visualizaciones del aspecto final del producto, que solo podrán realizarse tras terminar el prototipo final (v3).
+
+- [ ] Fotografías del prototipo final
+
+#### Panel de comunicación
+
+- [ ] **Versión digital en tamaño A1**
+- [ ] **Versión impresa en tamaño A3** → Para su incorporación al archivo de la asignatura
+- [ ] **Versión impresa en tamaño A1** → Para su presentación durante el laboratorio de testeo
+
+#### Vídeo-presentación
+Vídeo de entre 30 y 60 segundos para la comunicación del proyecto que ayude a visualizar la propuesta.
+
+- [ ] **Vídeo-presentación** en formato .mp4 o .m4v
+- [ ] **Código QR** para acceder al vídeo
+
+# Presentación
+
+### Laboratorio de testeo
+
+- [ ] Ficha de identificación del estudio
+- [ ] Itinerario de testeo → ¿cómo funcionan las pruebas?
+- [ ] Al menos 10 fichas de feedback que completarán los usuarios
+- [ ] Documentación gráfica del laboratorio de testeo
+
+
 

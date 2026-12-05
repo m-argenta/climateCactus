@@ -1,5 +1,59 @@
 @use "./variables.scss" as *;
 
+// Inert checkboxes on the published site
+article input[type="checkbox"].checkbox-toggle {
+  pointer-events: none;
+  cursor: default;
+}
+
+// Spacing between headers and first line of text
+article h1,
+article h2,
+article h3,
+article h4,
+article h5,
+article h6 {
+  margin-bottom: 0.1rem;
+  margin-top: 2.5rem;
+}
+
+article h1 + p,
+article h2 + p,
+article h3 + p,
+article h4 + p,
+article h5 + p,
+article h6 + p {
+  margin-top: 0.1rem;
+}
+
+// Article H1 is smaller than title
+article h1 {
+	font-size: 1.6em;
+	color: #117e78;
+	margin-top: 4rem;
+}
+
+// H3 and so on are Atkinson
+article h3,
+article h4,
+article h5,
+article h6 {
+	font-family: "Atkinson Hyperlegible Next"
+}
+
+article h3 {
+	font-size: 1.2em;
+}
+
+article h4 {
+	font-size: 1.07em;
+	color: #353C39 !important;
+	margin-top: 2rem;
+}
+
+article h4 { margin-bottom: 0rem; }
+article h4 + p { margin-top: 0rem; }
+
 #quartz-body > div.center > div.page-header > header * { font-size: 1.5em; }
 
 #quartz-root.page {
@@ -7,110 +61,219 @@
 }
 
 .toc {
-  .toc-header h3 {			font-size: 0.9rem;
-    						//text-transform: uppercase;
-    						letter-spacing: 0.05em;
-    						color: var(--secondary);			}
+  .toc-header h3 {		font-size: 0.9rem;
+    									//text-transform: uppercase;
+    									letter-spacing: 0.05em;
+    									color: var(--secondary);		}
   ul.toc-content {
-    li > a {				color: var(--secondary); // enlaces inactivos
-      						opacity: 0.45;
-      						border-left: 2px solid transparent;
-      						padding-left: 0.4rem;
-      &.in-view {           opacity: 1; // enlace activo según scrolleas
-        					color: var(--tertiary);				}} 
-    .depth-1 { 				padding-left: 0.5rem;				} // estos son para la sangría
+    li > a {					color: var(--secondary); 					// enlaces inactivos
+      								opacity: 0.45;
+      								border-left: 2px solid transparent;
+      								padding-left: 0.4rem;
+      &.in-view {     opacity: 1; 											// enlace activo según scrolleas
+        							color: var(--tertiary);			}} 
+    .depth-1 { 				padding-left: 0.5rem;				} 		// estos son para la sangría
     .depth-2 { 				padding-left: 1rem; 				}
     .depth-3 { 				padding-left: 1.5rem;				}}}
 
 .content-meta {				font-size: 0.8em;
-							opacity: 80%; 						}
+											opacity: 80%; 							}
 
 .search-button {			display: inline;
-							width: 100%; 						}
+											width: 100%; 								}
 
-.graph-container {			display: box;
-							width: flex;
-							flex: 2;
-							margin-top: 10px;
-							margin-bottom: 15px;				}
-.graph {					display: box;
-							width: flex;						}
+.graph-container {		display: box;
+											width: flex;
+											flex: 2;
+											margin-top: 10px;
+											margin-bottom: 15px;				}
+.graph {							display: box;
+											width: flex;								}
 
-.graph h3 {					display: none !important; 			}
+.graph h3 {						display: none !important; 	}
 
 
 .recent-notes {				margin-left: 0px;
-							width: flex;
-							max-width: 100%;
-							flex: 2;							}
+											width: flex;
+											max-width: 100%;
+											flex: 2;										}
 
-.recent-notes>ul.recent-ul>li .section>.desc>h3>a {	font-family: "Atkinson Hyperlegible Next"; }
+.recent-notes>ul.recent-ul>li .section>.desc>h3>a {	
+											font-family: "Atkinson Hyperlegible Next"; 
+																									}
 
 .recent-notes h3 {			
-							font-size: 1em;
-							line-height: 1em;
-							margin-top: 15px;
-							margin-bottom: 0px; 				}
+											font-size: 1em;
+											line-height: 1em;
+											margin-top: 15px;
+											margin-bottom: 0px; 				}
 
-.recent-notes ul {			padding: 0px;
-							margin: 0px;						}
+.recent-notes ul {		padding: 0px;
+											margin: 0px;								}
 
-.recent-notes ul li {		margin: 0px;
-							padding: 0px;						}
+.recent-notes ul li {	margin: 0px;
+											padding: 0px;								}
 
 .recent-notes>ul.recent-ul>li .section>.meta {}
 
-.recent-notes ul li p * {	font-size: 0.75em;
-							font-weight: bold;
-							line-height: 0.6em;
-							color: #67763b;
-							margin-bottom: 0px;
-							margin-top: 0px;
-							padding: 0px;						}
+.recent-notes ul li p * {	
+											font-size: 0.75em;
+											font-weight: bold;
+											line-height: 0.6em;
+											color: #67763b;
+											margin-bottom: 0px;
+											margin-top: 0px;
+											padding: 0px;								}
 
-hr { 						margin-bottom: 10px;
-							padding: 0; 						}
+hr { 									margin-bottom: 10px;
+											padding: 0; 								}
 
 footer {
-							margin-top: 15px;
-							margin-bottom: 15px;
-							padding: 0;							}
-footer * {					font-size: 0.95em; 
-							color: #3b1e42;
-							opacity: 100%; 						}
-footer *:hover {			color: #a672ff;						}
+											margin-top: 15px;
+											margin-bottom: 15px;
+											padding: 0;									}
+footer * {						font-size: 0.95em; 
+											color: #3b1e42;
+											opacity: 100%; 							}
+footer *:hover {			color: #a672ff;							}
 
-footer p {					display: none; 						}
+footer p {						display: none; 							}
 
-.niceButton {				display: box;
-							width: fit-content;
-							padding: 6px 12px 6px 12px;
-							margin-top:15px;
-							color: #f6f5f2;
-							border-radius:7px;
-							background: #2f2631;			  	}
-.niceButton:hover {			background: #7d427b;
-							transition: 0.3s;					}
+.niceButton {					display: box;
+											width: fit-content;
+											padding: 6px 12px 6px 12px;
+											margin-top:15px;
+											color: #f6f5f2;
+											border-radius:7px;
+											background: #2f2631;			  }
+.niceButton:hover {		background: #7d427b;
+											transition: 0.3s;						}
 
 .niceButtonBox {			display: flex;
-							justify-content: center;
-							gap: 1rem; 
-							flex-wrap: wrap;
-							margin: auto; 						}
+											justify-content: center;
+											gap: 1rem; 
+											flex-wrap: wrap;
+											margin: auto; 							}
 
-ul.toc-content li > a {		font-size: 0.8rem;
-  							line-height: 1.1;
-  							display: block;
-  							padding: 0.3rem 0;					}
+ul.toc-content li > a {		
+											font-size: 0.8rem;
+  										line-height: 1.1;
+  										display: block;
+  										padding: 0.3rem 0;					}
 
-ul.toc-content li > .depth-0 { color: #7d427b; }
-ul.toc-content li > .depth-3 { color: #267d92; }
+ul.toc-content li > .depth-0 { 	color: #7d427b; 	}
+ul.toc-content li > .depth-3 { 	color: #267d92; 	}
 
-* .external-icon { 			display: none !important; 			}
+* .external-icon { 		display: none !important; 	}
 
-.table-container table {	font-size: 0.9rem;
-  th, td { 					padding: 0.4em 1.5em;				}
-  & > * {					line-height: 1.1rem;				}}
+.table-container table {				
+											font-size: 0.9rem;
+  										th, td { padding: 0.4em 1.5em; }
+  										& > * {	line-height: 1.1rem; 	}}
+
+
+// --------------------------------------------------- CUSTOM CHECKBOXES
+
+:root {
+  --task-unchecked: #881f57; 	// [ ]
+  --task-empty:  		#64847E;  // [E]
+  --task-rejected: 	#60204c;  // [Z]
+  --task-done:     	#596b19;  // [X]
+  --task-partial:  	#a66f06;  // [/]
+  --task-mark:     	#f6f5f1;  // Symbol
+}
+
+// All text styles
+.page article li[data-task="E"]:has(> input[type="checkbox"]:checked) {
+  color: var(--task-empty);
+  text-decoration: none;
+}
+.page article li[data-task="Z"]:has(> input[type="checkbox"]:checked) {
+  color: var(--task-rejected);
+  text-decoration: none;
+}
+.page article li[data-task="x"]:has(> input[type="checkbox"]:checked),
+.page article li[data-task="X"]:has(> input[type="checkbox"]:checked) {
+  color: var(--task-done);
+  text-decoration: none;
+}
+.page article li[data-task="/"]:has(> input[type="checkbox"]:checked) {
+  color: var(--task-partial);
+  text-decoration: none;
+}
+.page article li:has(> input[type="checkbox"]:not(:checked)) {
+  color: var(--task-unchecked);
+}
+
+// [ ] Unchecked tasks -> They are marked as pending
+article li:has(> input[type="checkbox"]:not(:checked)) > input[type="checkbox"] {
+  border-color: var(--task-unchecked);
+  background-color: var(--task-unchecked);
+}
+
+// [E] Empty tasks -> They're not marked as pending
+article li[data-task="E"] > input[type="checkbox"]:checked {
+  border-color: var(--task-empty);
+  background-color: var(--light); // base fill
+  &::after { content: none; }     // base tick
+}
+
+// [Z] Rejected
+article li[data-task="Z"] > input[type="checkbox"]:checked {
+  border-color: var(--task-rejected);
+  background-color: var(--task-rejected);
+
+  &::before,
+  &::after {
+    content: "";
+    display: block;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 2px;
+    height: 10px;
+    border: none;
+    background: var(--task-mark);
+  }
+  &::before { transform: translate(-50%, -50%) rotate(45deg); }
+  &::after  { transform: translate(-50%, -50%) rotate(-45deg); }
+}
+
+// [X] Checked
+article li[data-task="x"] > input[type="checkbox"]:checked,
+article li[data-task="X"] > input[type="checkbox"]:checked {
+  border-color: var(--task-done);
+  background-color: var(--task-done);
+  &::after { border-color: var(--task-mark); }
+}
+
+// [/] Partial
+article li[data-task="/"] > input[type="checkbox"]:checked {
+  border-color: var(--task-partial);
+  background-color: var(--task-partial);
+  &::before, &::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 2px;
+    height: 10px;
+    border: none;
+    background: var(--task-mark);
+  }
+  &::before { transform: translate(-50%, -50%) rotate(45deg); }
+  &::after  { transform: translate(-50%, -50%) rotate(45deg); }
+}
+
+.page article li:has(> input[type="checkbox"]) a {
+  color: inherit;
+  font-weight: normal;
+}
+.page article li:has(> input[type="checkbox"]) a:hover {
+  text-decoration: underline;
+}
+
+// --------------------------------------------------- CUSTOM CHECKBOXES
 
 body:has(article.nodeGraphPage) .graph { display: none !important; }
 body:has(article.homeStyle) .content-meta { display: none; }
