@@ -27,6 +27,47 @@ En la siguiente página se reúnen todos los requisitos para asegurar que el pro
 Documentación de desarrollo del proyecto.
 
 ### Lecturas del Metasystem Design
+Todo el proyecto está basado en un modelo y estrategia de diseño para el desarrollo sostenible desarrollado por por [Claudia Sánchez Orozco](https://metasystemdesign.org/our_team/claudia-alejandra-sanchez-orozco/). Como marco de trabajo, se trabaja en la asignatura [Diseño Integral](https://www.ucm.es/gradodiseno/diseno-de-producto) de cuarto curso del Grado en Diseño de la [Universidad Complutense de Madrid](https://www.ucm.es/).
+
+Las lecturas del Metasistema son una parte esencial de la programación de la asignatura, ya que sin ellas no es posible realizar el [[Mapa de Sistemas]] ni completar las fichas del _MSD Workbook_ o el _MSDR Workbook: Design Project Tools_.
+
+#### Módulo 1. Sistemas, diseño y desarrollo sostenible
+- [x] Introducción
+- [x] El Metasistema: modelo, visión y estrategia de diseño
+
+#### Módulo 2. Sistemas, simplificación vs. complejidad
+- [x] Diseño y fragmentación
+- [x] Pensamiento sistémico
+- [x] Pensamiento complejo
+- [x] Diseño, complejidad y emergencia
+- [x] Somos causa y somos efecto
+
+#### Módulo 3. Sistemas, economía y ecología
+- [x] Nociones de sistema económico
+- [x] Economía vs. ecología
+- [x] Diseño y ecosistemas
+
+#### Módulo 4. Diseño y sistemas, el estado del sistema
+- [x] El diseño desde la perspectiva de sistemas
+- [x] Propiedades de los sistemas: atributos esenciales del diseño I
+- [x] Propiedades de los sistemas: atributos esenciales del diseño II
+
+#### Módulo 5. Diseño y bienestar humano
+- [x] Diseño y bienestar humano
+- [x] El bienestar humano como un derecho
+- [x] El bienestar humano como capacidades
+- [x] El bienestar humano como sistema complejo y dinámico
+- [x] El enfoque multidimensional del bienestar y desarrollo humanos
+- [x] Las dimensiones del bienestar humano como principios fundamentales del diseño
+
+#### Módulo 6. Ciclo vital y dinámica del diseño
+- [x] Diseño y ciclo de vida
+- [x] Obsolescencia, reciclaje y upcycling
+- [x] Diseñar ciclos de vida sostenibles
+
+#### Módulo 7. Diseño y desarrollo sostenible, estrategias y escenarios
+- [x] Diseño y desarrollo humano
+- [x] Objetivos de diseño para el desarrollo sostenible
 
 ### Ontología del Metasystem Design
 Cada estudio realizará un _Mapa de Sistemas_, ordenando 160 conceptos presentes en la teoría de la teoría MSD en un esquema en formato digital con versión física en tamaño A1. Para ordenar los términos correctamente es imprescindible completar las lecturas.
