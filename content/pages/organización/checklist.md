@@ -29,7 +29,9 @@ Documentación de desarrollo del proyecto.
 ### Lecturas del Metasystem Design
 Todo el proyecto está basado en un modelo y estrategia de diseño para el desarrollo sostenible desarrollado por por [Claudia Sánchez Orozco](https://metasystemdesign.org/our_team/claudia-alejandra-sanchez-orozco/). Como marco de trabajo, se trabaja en la asignatura [Diseño Integral](https://www.ucm.es/gradodiseno/diseno-de-producto) de cuarto curso del Grado en Diseño de la [Universidad Complutense de Madrid](https://www.ucm.es/).
 
-Las lecturas del Metasistema son una parte esencial de la programación de la asignatura, ya que sin ellas no es posible realizar el [[Mapa de Sistemas]] ni completar las fichas del _MSD Workbook_ o el _MSDR Workbook: Design Project Tools_.
+Las lecturas del Metasistema son una parte esencial de la programación de la asignatura, ya que sin ellas no es posible realizar el _Mapa de Sistemas_ ni completar las fichas del _MSD Workbook_ o el _MSDR Workbook: Design Project Tools_.
+
+El conjunto de siete módulos tiene un total de 35.433 palabras, con un tiempo estimado de lectura de entre 3 y 4 horas, pero para poder ubicar y contextualizar las 160 palabras presentes en el [[Mapa de Sistemas]] será necesario leer cada sección varias veces.
 
 #### Módulo 1. Sistemas, diseño y desarrollo sostenible
 - [x] Introducción
