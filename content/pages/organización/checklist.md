@@ -143,10 +143,10 @@ El proyecto se desarrolla con conocimiento de los siguientes marcos, tratando de
 
 #### Escenarios 2050
 El proyecto tiene en cuenta los [[Escenarios 2050]] planteados por ARUP en 2016, y es compatible con cualquiera de ellos.
-- [x] **Post-anthropocene** → 
-- [x] **Humans Inc.** → 
-- [x] **Greentocracy** → 
-- [x] **Extinction Express** → 
+- [x] **Post-anthropocene** 
+- [x] **Humans Inc.** 
+- [x] **Greentocracy** 
+- [x] **Extinction Express** 
 
 #### New European Bauhaus
 El proyecto responde a los principios de la [[principios NEB|Nueva Bauhaus Europea]].
@@ -157,13 +157,10 @@ El proyecto responde a los principios de la [[principios NEB|Nueva Bauhaus Europ
 #### Objetivos de Desarrollo Sostenible
 El proyecto responde a un mínimo de 3 [[objetivos de desarrollo sostenible|Objetivos de Desarrollo Sostenible]] de la Unión Europea, que deben ser los siguientes:
 
-- [x] **\#4 Quality education** → 
-- [x] **\#12 Responsible consumption** → 
-- [x] **\#13 Climate action** → 
-
-Además, opcionalmente, puede dar respuesta a otros:
-
-- [x] **\#10. Reduced inequalities** → 
+- [x] **\#4 Quality education** (obligatorio)
+- [x] **\#12 Responsible consumption** (obligatorio)
+- [x] **\#13 Climate action** (obligatorio)
+- [x] **\#10. Reduced inequalities** 
 
 # Metodología y objetivos
 Los objetivos generales del proyecto y los requisitos metodológicos dan lugar a las diferentes fases de desarrollo. 
@@ -295,25 +292,25 @@ Los siguientes elementos no forman parte de la encuadernación pero deben inclui
 #### Ciclo de vida del sistema diseñado
 Descripción en detalle de cada una de las fases del ciclo vital del sistema.
 
-- [x] **1. Extracción de materia prima** →
-- [x] **2. Transformación en materiales** →
-- [x] **3. Fabricación de componentes** →
-- [x] **4. Ensamblaje de componentes** →
-- [x] **5. Distribución y acceso** →
-- [x] **6. Instalación y uso** →
-- [x] **7. Mantenimiento y reparación** →
-- [x] **8. Actualización** →
-- [x] **9. Desmontaje y desecho** →
-- [x] **10. Asimilación** →
+- [x] **1. Extracción de materia prima** 
+- [x] **2. Transformación en materiales** 
+- [x] **3. Fabricación de componentes** 
+- [x] **4. Ensamblaje de componentes** 
+- [x] **5. Distribución y acceso** 
+- [x] **6. Instalación y uso** 
+- [x] **7. Mantenimiento y reparación** 
+- [x] **8. Actualización** 
+- [x] **9. Desmontaje y desecho** 
+- [x] **10. Asimilación** 
 
 De cada una de las fases, se listarán:
-- **Entradas _(inputs)_** → 
-- **Procesos unitarios** → 
-- **Ubicaciones geográficas** → 
-- **Agentes sociales** → 
-- **Servicios de los ecosistemas** → 
-- **Salidas _(outputs)_** → 
-- **Transporte** → 
+- **Entradas _(inputs)_** 
+- **Procesos unitarios** 
+- **Ubicaciones geográficas** 
+- **Agentes sociales** 
+- **Servicios de los ecosistemas** 
+- **Salidas _(outputs)_** 
+- **Transporte** 
 
 #### Dinámica del sistema diseñado
 Un análisis de los efectos, consecuencias o impactos que tienen las diferentes fases del ciclo de vida del producto sobre los ecosistemas.
@@ -349,11 +346,11 @@ Cada integrante del estudio prototipa 2 escenarios de desarrollo sostenible que 
 	- [x] **Objetivos de Desarrollo Sostenible**
 	- [x] **Valores de la New European Bauhaus**
 - [x] **Sistema AEIOU** → ¿A qué debe dar respuesta la propuesta, y cuál es su propósito, función, entorno de uso y contexto?
-	- [x] **Actividades/Acciones** →
-	- [x] **Entornos/Espacios** →
-	- [x] **Informaciones** →
-	- [x] **Objetos** →
-	- [x] **Usuarios** →
+	- [x] **Actividades/Acciones** 
+	- [x] **Entornos/Espacios** 
+	- [x] **Informaciones** 
+	- [x] **Objetos** 
+	- [x] **Usuarios** 
 
 #### Proyección de tendencias
 Análisis de los factores que rodean la gestión de la tipología de evento climático seleccionado a lo largo del tiempo en las siguientes dimensiones: personas, cultura, tecnología, materiales, producción, negocio, otros.
@@ -526,9 +523,12 @@ Plan de reutilización, reparación, actualización y asimilación del producto,
 #### Evaluación e informe de impacto climático
 Utilizaremos las herramientas del Metasistema para analizar el impacto del kit climático diseñado.
 
+- [ ] Portada del MSD Workbook
 - [ ] Aproximación al sistema diseñado
 - [ ] Ciclo vital del sistema diseñado
+- [ ] Mapa de ubicación geográfica
 - [ ] Dinámica del sistema diseñado
+- [ ] Contraportada del MSD Workbook
 
 #### Protocolos de actuación
 
