@@ -130,12 +130,12 @@ Requisitos generales que delimitan la idea de proyecto.
 ### Áreas de acción climática
 Responde a al menos dos.
 
+- [x] **Adaptación** → Adecúa espacios y prácticas a nuevas condiciones ambientales, y reduce la vulnerabilidad de una comunidad a posibles impactos climáticos
+- [x] **Comunicación** → Difunde información que promueve a la participación, la sensibilización o a un cambio de comportamiento por parte de la sociedad
+- [x] **Resiliencia** → Fortalece la capacidad de una comunidad para anticiparse, resistir o recuperarse de fenómenos meteorológicos
+- [x] **Observación, anticipación y alerta** → Es una herramienta con la capacidad de anticipar o alertar ante riesgos, y comunicar o activar protocolos
 - [E] Mitigación
-- [E] Adaptación
-- [x] Comunicación
-- [x] Resiliencia
 - [E] Captura y almacenamiento de carbono
-- [x] Observación, anticipación y alerta
 
 ### Marcos compatibles
 El proyecto se desarrolla con conocimiento de los siguientes marcos, tratando de responder a las necesidades que cada uno plantea.
@@ -639,10 +639,10 @@ Vídeo de entre 30 y 60 segundos para la comunicación del proyecto que ayude a 
 
 ### Laboratorio de testeo
 
-- [ ] Ficha de identificación del estudio
-- [ ] Itinerario de testeo → ¿cómo funcionan las pruebas?
-- [ ] Al menos 10 fichas de feedback que completarán los usuarios
-- [ ] Documentación gráfica del laboratorio de testeo
+- [ ] **Ficha de identificación del estudio**
+- [ ] **Itinerario de testeo** → ¿cómo funcionan las pruebas?
+- [ ] **Fichas de feedback** → Completadas por los usuarios (al menos 10)
+- [ ] **Documentación** →  Fotos y vídeos del laboratorio de testeo
 
 
 
