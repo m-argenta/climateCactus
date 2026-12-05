@@ -452,26 +452,26 @@ Una vez definido el sistema base, cada estudio debe crear dos _user-persona_ que
 #### Sistema al detalle
 Versión final de la definición de la idea de propuesta.
 
-- [ ] Nombre de la propuesta
-- [ ] Objetivos, área de acción y _visión utópica del sistema_
-- [ ] _Concept sketch_ de sus componentes, estructura y dinámica
-- [ ] Definición de la propuesta a través del sistema AEIOU
-	- [ ] **Actividades**
-	- [ ] **Entornos**
-	- [ ] **Informaciones**
-	- [ ] **Objetos**
-	- [ ] **Usuarios**
+- [x] Nombre de la propuesta
+- [x] Objetivos, área de acción y _visión utópica del sistema_
+- [/] _Concept sketch_ de sus componentes, estructura y dinámica
+- [/] Definición de la propuesta a través del sistema AEIOU
+	- [x] **Actividades**
+	- [x] **Entornos**
+	- [/] **Informaciones**
+	- [/] **Objetos**
+	- [x] **Usuarios**
 
 #### _User Journey_
 Interacciones del usuario con el sistema en las diferentes fases _(key stages)_.
 
-- [ ] **Aware/Discover** → ¿Cómo llega el usuario a encontrar el producto?
-- [ ] **Join/Acceso** → ¿Cómo accede el usuario al producto?
-- [ ] **Pre** → Antes de comenzar a usar el producto
-- [ ] **Use** → Durante el uso del producto
-- [ ] **Post** → Al terminar de usar el producto
-- [ ] **Service** → Servicios a los que puede acceder después del uso
-- [ ] **Engagement** → Ciclo de compromiso
+- [x] **Aware/Discover** → ¿Cómo llega el usuario a encontrar el producto?
+- [x] **Join/Acceso** → ¿Cómo accede el usuario al producto?
+- [x] **Pre** → Antes de comenzar a usar el producto
+- [x] **Use** → Durante el uso del producto
+- [x] **Post** → Al terminar de usar el producto
+- [x] **Service** → Servicios a los que puede acceder después del uso
+- [x] **Engagement** → Ciclo de compromiso
 
 **En cada una de las fases de uso se pueden preveer:**
 - **Actividades/Acciones** → verbos en infinitivo
@@ -550,9 +550,9 @@ Utilizaremos las herramientas del Metasistema para analizar el impacto del kit c
 
 ### Prototipado v1
 
-- [ ] Un prototipo de calidad media a escala 1:1
-- [ ] Documentación del proceso de testeo, 25 de Noviembre de 2026
-- [ ] Matriz de feedback
+- [x] Un prototipo de calidad media a escala 1:1
+- [x] Documentación del proceso de testeo, 25 de Noviembre de 2026
+- [x] Matriz de feedback
 
 ### Prototipado v2
 
