@@ -249,8 +249,11 @@ Se especifica un guión para la producción de la memoria de trabajo.
 - **Contraportada**
 	- Nombre del proyecto + Lugar y fecha (MADRID SEP-DIC 2026)
 
-- [ ] Es imprescindible seguir el guión de organización / secuencia de la información para facilitar la comprensión del proceso y posterior consulta
-- [ ] La memoria del proyecto incluye todas las versiones del proceso, incluidas las corregidas y finales de cada entregable
+#### Organización de la memoria
+La memoria del proyecto incluye todas las versiones del proceso, incluidas las corregidas y finales de cada entregable. Es imprescindible seguir el guión de organización para facilitar la comprensión del proceso y posterior consulta.
+
+- [ ] La memoria está completa
+- [ ] La memoria está en orden
 
 ### Formato
 
