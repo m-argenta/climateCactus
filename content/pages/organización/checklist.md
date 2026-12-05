@@ -88,7 +88,6 @@ Durante el transcurso de la asignatura cada estudio mantendrá actualizado un Mu
 Se puede entregar en formato físico, digital o _phygital_.
 
 - [x] **Declaración de integrantes y roles**
-- [x] **Plan de trabajo** → Asignación de tareas
 - [x] **Rúbricas de evaluación** → Para la comprobación de tareas
 - [/] **Bitácora** → Documenta todos los avances, cambios y resultados.
 - [Z] **Registro de actividades** → Los miembros del estudio recogerán pruebas de asistencia a cualquier evento relacionado con el diseño en el que participen **en su tiempo libre, fuera del horario de clase** durante los meses en que se desarrolla el proyecto y enviarán por correo un informe antes del 2 de Diciembre de 2026
@@ -188,63 +187,81 @@ Se justifica el proyecto mediante la documentación obtenida durante las fases d
 Se especifica un guión para la producción de la memoria de trabajo.
 
 - **Portada**
-	- Logo del proyecto
-	- Tipología del proyecto
-	- Nombres y apellidos de los integrantes del equipo
+	- **Logo** del proyecto
+	- **Tipología** del proyecto
+	- Nombres y apellidos de los **integrantes del equipo**
 	- Universidad / Facultad / Grado / Asignatura / Profesora
 - **Diseño y sistemas**
-	- El diseño y todo aquello que está interconectado (visualización de avances de mapa + mapa A1 plegado a A3 como anexo: no encuadernar el mapa sistémico).
-	- Derechos Humanos, Objetivos de Desarrollo Sostenible y New European Bauhaus. Código QR del episodio de podcast desarrollado.
-	- Urban Mining + DfD (Panel UM + Check List + Foto prototipo + QR del vídeo)
-- **Estudio de caso / estado del sistema**
-	- Portada
-	- Aproximación al estado diseñado
-	- Ciclo Vital del sistema diseñado
-	- Mapa de ubicación geográfica y transporte
-	- Dinámica del sistema diseñado (Efectos + Valoración + Estrategias)
-	- Escenarios de desarrollo sostenible del diseño (2 propuestas por integrante)
-	- Contraportada
-- **Definición del proyecto / briefing**
-	- Brief del proyecto
-	- Tendencias
+	- **Mapeo MSD**
+		- Visualización de avances del **Mapa de Sistemas**
+		- **Mapa de Sistemas** A1 plegado a A3 como anexo (no encuadernar)
+	- **Marcos**
+		- Derechos Humanos
+		- Objetivos de Desarrollo Sostenible
+		- New European Bauhaus.
+	- **Podcast** → Código QR
+	- **Urban Mining + DfD**
+		- Panel UM
+		- Check List
+		- Foto prototipo
+		- Vídeo → Código QR
+- **MSD Workbook** → Estudio de caso / estado del sistema
+	- **Portada**
+	- **Aproximación** al estado diseñado
+	- **Ciclo vital** del sistema diseñado
+	- Mapa de **ubicación geográfica** y transporte
+	- **Dinámica** del sistema diseñado (Efectos + Valoración + Estrategias)
+	- **Escenarios de desarrollo sostenible** del diseño (2 propuestas por integrante)
+	- **Contraportada**
+- **Briefing** → Definición del proyecto
+	- **Brief** del proyecto
+	- **Tendencias**
 	- Requerimientos
-- **Desarrollo del proyecto / diseño base**
-	- Bocetos (5 propuestas por integrante)
-	- Co-creaciones (puesta en común de propuestas)
-	- Proceso → Sistema Base (Propósito + AEIOU + Concept sketch)
-	- Resultados → Sistema Base (Propósito + AEIOU + Concept sketch)
-	- UX Base / User persona + Mapa de empatía
-- **Desarrollo del proyecto / diseño a detalle**
-	- Proceso → Sistema a Detalle (Propósito + AEIOU + Concept sketch)
-	- Resultados → Sistema a Detalle (Propósito + AEIOU + Concept sketch)
-	- UX a detalle → User Journey Map (Proceso + Versión final)
-	- Investigación de materiales y procesos de fabricación
-	- Definición de materiales + Fichas técnicas + Muestras físicas
-	- Propuesta de materiales y procesos de fabricación alternativos
-	- Planos técnicos normalizados (conjunto + despiece + sistema europeo)
-	- Artes finales (impresión + desarrollos + acabados)
-	- Manuales y guías de construcción (especificaciones técnicas)
-	- Diagramas de secuencia de procesos de fabricación del kit
-	- Listado de piezas
-	- Prototipos → 1º versión (fotografía de producto: iluminación, escala, proporción)
-	- Testeo (documentación gráfica)
-	- Matriz de feedback
-- **Entrega del diseño / comunicación**
-	- Panel de comunicación del proyecto (imagen de referencia)
-	- Vídeo pitch del proyecto (con código QR para visualización)
-	- UX / Service Journey (proceso + versión final)
-	- Prototipos → 2º versión (fotografía de producto: iluminación, escala, proporción)
-	- Testeo (documentación gráfica)
-	- Prototipos → 3º versión (fotografía de producto: iluminación, escala, proporción)
-	- Laboratorio de testeo (documentación gráfica)
-	- Fichas de testeo / Feedback de usuario (mínimo 10)
-- **MSD del proyecto (formato A3)**
-	- MSD workbook del proyecto (portada + aproximación al sistema diseñado + ciclo vital + mapa de ubicación geográfica + dinámica del diseño / efectos + contraportada)
-- **Evaluación del diseño / valoración del proceso y resultados**
-	- Conclusiones (individual)
-	- Valoración crítica, autocrítica y constructiva del proceso y los resultados (individual)
+- **Desarrollo del sistema base**
+	- **Bocetos** → 5 por persona
+	- **Co-creaciones** → Puesta en común de bocetos
+	- **Sistema Base** → Proceso + resultados (Propósito + AEIOU + Concept sketch)
+	- **Usuario** → User-persona y mapa de empatía
+- **Desarrollo del diseño a detalle**
+	- **Sistema a Detalle** →  Proceso + resultados (Propósito + AEIOU + Concept sketch)
+	- **User Journey** → UX a detalle (Proceso + versión final)
+	- **Materiales y procesos de fabricación**
+		- Investigación sobre materiales y procesos de fabricación
+		- Definición de materiales + fichas técnicas + muestras físicas
+		- Propuesta de materiales y procesos de fabricación alternativos
+	- **Planos técnicos** → Conjunto + despiece + sistema europeo
+	- **Artes finales** → Proceso + acabados + impresión
+	- **Manuales** → Guías de construcción + especificaciones técnicas
+	- **Diagramas de procesos** → Secuencias de fabricación
+	- **Listado de piezas** → Junto a proveedores, alternativas y precios
+	- **Prototipo v1**
+		- **Fotografías de producto** (iluminación, escala, proporción)
+		- **Testeo** → Documentación gráfica del proceso de testeo
+		- **Matriz de feedback** → Conclusiones del proceso de testeo
+- **Comunicación** → Entrega del diseño
+	- **Panel de comunicación** → Referencia e imágenes del proyecto
+	- **Vídeo pitch del proyecto** →  Código QR 
+	- **Service Journey** → Proceso + versión final
+	- **Prototipo v2**
+		- **Fotografías de producto** (iluminación, escala, proporción)
+		- **Testeo** → Conclusiones del proceso de testeo
+	- **Prototipo v3** 
+		- **Fotografías de producto** (iluminación, escala, proporción)
+		- **Laboratorio de testeo** → Documentación gráfica del proceso de testeo
+		- **Fichas de testeo** → Feedback de usuario (mínimo 10)
+- **MSD Workbook** → Evaluación del sistema diseñado
+	- **Portada**
+	- **Aproximación** al estado diseñado
+	- **Ciclo vital** del sistema diseñado
+	- Mapa de **ubicación geográfica** y transporte
+	- **Dinámica** del sistema diseñado (Efectos + Valoración + Estrategias)
+	- **Contraportada**
+- **Evaluación del diseño** → Valoración del proceso y resultados
+	- **Conclusiones** → De cada miembro del grupo
+	- **Valoración** → Crítica constructiva del proceso y los resultados, autocrítica de cada miembro del grupo
 - **Contraportada**
-	- Nombre del proyecto + Lugar y fecha (MADRID SEP-DIC 2026)
+	- Nombre del proyecto
+	- Lugar y fecha \[ MADRID | SEP • DIC 2026 ]
 
 #### Organización de la memoria
 La memoria del proyecto incluye todas las versiones del proceso, incluidas las corregidas y finales de cada entregable. Es imprescindible seguir el guión de organización para facilitar la comprensión del proceso y posterior consulta.
@@ -567,6 +584,7 @@ Utilizaremos las herramientas del Metasistema para analizar el impacto del kit c
 ### Estrategia de comunicación
 
 - [ ] Identidad visual del proyecto: manual de la marca
+	- [ ] Logo del proyecto
 - [ ] Materiales promocionales e informativos
 
 #### Fotografías de producto
@@ -575,10 +593,41 @@ El panel de comunicación debe incluir fotografías o visualizaciones del aspect
 - [ ] Fotografías del prototipo final
 
 #### Panel de comunicación
+Panel de comunicación en formato A1, maquetado en InDesign o Affinity Publisher.
 
+- **Presentación del proyecto**
+	- [ ] Nombre del proyecto
+	- [ ] Tipología del proyecto
+- **Créditos**
+	- [ ] Nombre y apellidos de los integrantes del equipo
+	- [ ] Correo de contacto del estudio
+	- [ ] Universidad Complutense de Madrid / Facultad de Bellas Artes / Grado en Diseño / Diseño Integral / Profesora: Claudia Alejandra Sánchez Orozco / 2026-2027
+- **Problemas que se abordan**
+	- [ ] Definición/descripción del problema
+	- [ ] Eventos climáticos que se abordan
+	- [ ] Áreas de acción 
+- **Propuesta**
+	- [ ] **Sistema AEIOU** → componentes, estructura, función
+	- [ ] **Objetivos** del kit diseñado
+	- [ ] **Dinámica** del kit diseñado
+	- [ ] **UX / Service Journey** → breve descripción de los servicios de mantenimiento, reparación, actualización y asimilación
+- **Estrategia y beneficios**
+	- [ ] Estrategias y acciones de diseño para el desarrollo sostenible
+	- [ ] Criterios de diseño para la economía circular, diseño para el desmontaje
+	- [ ] Impactos positivos del sistema (ecológicos, sociales)
+- **Marcos compatibles**
+	- [ ] **Escenarios 2050**, descripción del marco conceptual y contextualización
+	- [ ] **Objetivos de Desarrollo Sostenible** relacionados con el proyecto
+	- [ ] Cómo se aplican los principios y valores de la **New European Bauhaus** al proyecto
+- **Códigos QR**
+	- [ ] **Panel de comunicación** → Versión digital
+	- [ ] **Vídeo pitch** → visualización (propuesta de valor del kit)
+	- [ ] **Web del kit** (opcional)
+
+**Entrega**
 - [ ] **Versión digital en tamaño A1**
-- [ ] **Versión impresa en tamaño A3** → Para su incorporación al archivo de la asignatura
-- [ ] **Versión impresa en tamaño A1** → Para su presentación durante el laboratorio de testeo
+- [ ] **Versión impresa en tamaño A3** → Papel offset. Para su incorporación al archivo de la asignatura. 
+- [ ] **Versión impresa en tamaño A1** → Papel offset. Para su presentación durante el laboratorio de testeo
 
 #### Vídeo-presentación
 Vídeo de entre 30 y 60 segundos para la comunicación del proyecto que ayude a visualizar la propuesta.
