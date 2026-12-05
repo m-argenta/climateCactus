@@ -15,7 +15,7 @@ unlisted:
 stealth:
 draft: false
 ---
-Los requisitos del proyecto **Kit para la acción climática** que desarrollamos como parte de la asignatura **Diseño Integral** en el Grado en Diseño de la Universidad Complutense de Madrid (Septiembre-Enero de 2026).
+Los requisitos del proyecto **Kit para la acción climática** que desarrollamos como parte de la asignatura **Diseño Integral** en el Grado en Diseño de la Universidad Complutense de Madrid (Septiembre de 2026 → Diciembre de 2026).
 
 > _Sistema de productos, información y estrategias dirigido a mejorar la preparación, la adaptación y la resiliencia de una comunidad ante una situación climática concreta._
 
