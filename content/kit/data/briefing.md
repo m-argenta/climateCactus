@@ -19,8 +19,8 @@ draft: false
 Antes de comenzar el desarrollo del sistema, necesitamos crear el briefing para asegurarnos de que este responderá tanto a los [[checklist|requisitos del proyecto]] como a las necesidades identificadas durante la fase analítica y de investigación del proyecto.
 
 El briefing tiene en cuenta:
-- Los [[Escenarios 2050]] publicados por ARUP.
-- Los [[Objetivos de Desarrollo Sostenible]].
+- Los [[escenarios 2050]] publicados por ARUP.
+- Los [[objetivos de desarrollo sostenible]].
 - Los [[principios NEB|principios de la New European Bauhaus]].
 
 Define al menos dos áreas de acción climáticas, de entre las siguientes:

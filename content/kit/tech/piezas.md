@@ -1,0 +1,17 @@
+---
+date: 2026-09-14
+title: piezas y proveedores
+aliases:
+description: catálogo de proveedores y listado de piezas para un proyecto de radio vecinal. equipo de trabajo climateCactus.
+image:
+lang: ES
+tags:
+cssclasses:
+enabletoc: false
+password:
+unlisted:
+stealth:
+draft: false
+---
+
+

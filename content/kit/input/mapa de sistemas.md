@@ -15,9 +15,10 @@ unlisted:
 stealth:
 draft: false
 ---
+El _Mapa de Sistemas_ ordena 160 conceptos presentes que forman parte de la teoría del [[Metasystem]] en un esquema en formato digital con versión física en tamaño A1. Para ordenar los términos correctamente es imprescindible completar las lecturas.
 
+---
 
-<br><br>
 
 ## Versión final
 
@@ -49,7 +50,7 @@ Acceder con QR
 
 
 <br><br>
-## Proceso
+# Proceso
 Versiones anteriores del mapa que muestran el proceso.
 
 ###  Proceso A
@@ -80,3 +81,11 @@ Tras las versiones en Figma, he trasladado el mapa a una versión digital intera
 9. Procesos
 
 ![[force-graph-color-palette.png]]
+
+
+---
+
+- [x] **Mapa de Sistemas v1** (digital)
+- [x] **Mapa de Sistemas v2** (digital)
+- [x] **Mapa de Sistemas v3** (digital)
+	- [x] Versión impresa en tamaño A1 / A3

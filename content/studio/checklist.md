@@ -15,85 +15,21 @@ unlisted:
 stealth:
 draft: false
 ---
-Los requisitos del proyecto **Kit para la acción climática** que desarrollamos como parte de la asignatura **Diseño Integral** en el Grado en Diseño de la Universidad Complutense de Madrid (Septiembre de 2026 → Diciembre de 2026).
-
-> _Sistema de productos, información y estrategias dirigido a mejorar la preparación, la adaptación y la resiliencia de una comunidad ante una situación climática concreta._
-
-En la siguiente página se reúnen todos los requisitos para asegurar que el proyecto cumple con los objetivos de las fases 4 y 5  de desarrollo: acompañar el proyecto de una **memoria de desarrollo** que incluya **planificación estratégica** y sirva para **evaluar y validar** los resultados obtenidos.
+En la siguiente página se reúnen todos los requisitos del [[proyecto]], para asegurar que el proyecto cumple con los objetivos de las fases 4 y 5  de desarrollo: acompañar el proyecto de una **memoria de desarrollo** que incluya **planificación estratégica** y sirva para **evaluar y validar** los resultados obtenidos.
 
 ---
 
 # Documentación
 Documentación de desarrollo del proyecto.
 
-### Lecturas del Metasystem Design
-Todo el proyecto está basado en un modelo y estrategia de diseño para el desarrollo sostenible desarrollado por por [Claudia Sánchez Orozco](https://metasystemdesign.org/our_team/claudia-alejandra-sanchez-orozco/). Como marco de trabajo, se trabaja en la asignatura [Diseño Integral](https://www.ucm.es/gradodiseno/diseno-de-producto) de cuarto curso del Grado en Diseño de la [Universidad Complutense de Madrid](https://www.ucm.es/).
+### [[metasystem#Lecturas MSD|Lecturas MSD]]
 
-Las lecturas del Metasistema son una parte esencial de la programación de la asignatura, ya que sin ellas no es posible realizar el _Mapa de Sistemas_ ni completar las fichas del _MSD Workbook_ o el _MSDR Workbook: Design Project Tools_.
+### [[Mapa de Sistemas]]
 
-El conjunto de siete módulos tiene un total de 35.433 palabras, con un tiempo estimado de lectura de entre 3 y 4 horas, pero para poder ubicar y contextualizar las 160 palabras presentes en el [[Mapa de Sistemas]] será necesario leer cada sección varias veces.
+### [[mural|MURAL: Seguimiento del proyecto]]
 
-#### Módulo 1. Sistemas, diseño y desarrollo sostenible
-- [x] Introducción
-- [x] El Metasistema: modelo, visión y estrategia de diseño
+### [[carpeta|Carpeta del estudio]]
 
-#### Módulo 2. Sistemas, simplificación vs. complejidad
-- [x] Diseño y fragmentación
-- [x] Pensamiento sistémico
-- [x] Pensamiento complejo
-- [x] Diseño, complejidad y emergencia
-- [x] Somos causa y somos efecto
-
-#### Módulo 3. Sistemas, economía y ecología
-- [x] Nociones de sistema económico
-- [x] Economía vs. ecología
-- [x] Diseño y ecosistemas
-
-#### Módulo 4. Diseño y sistemas, el estado del sistema
-- [x] El diseño desde la perspectiva de sistemas
-- [x] Propiedades de los sistemas: atributos esenciales del diseño I
-- [x] Propiedades de los sistemas: atributos esenciales del diseño II
-
-#### Módulo 5. Diseño y bienestar humano
-- [x] Diseño y bienestar humano
-- [x] El bienestar humano como un derecho
-- [x] El bienestar humano como capacidades
-- [x] El bienestar humano como sistema complejo y dinámico
-- [x] El enfoque multidimensional del bienestar y desarrollo humanos
-- [x] Las dimensiones del bienestar humano como principios fundamentales del diseño
-
-#### Módulo 6. Ciclo vital y dinámica del diseño
-- [x] Diseño y ciclo de vida
-- [x] Obsolescencia, reciclaje y upcycling
-- [x] Diseñar ciclos de vida sostenibles
-
-#### Módulo 7. Diseño y desarrollo sostenible, estrategias y escenarios
-- [x] Diseño y desarrollo humano
-- [x] Objetivos de diseño para el desarrollo sostenible
-
-### Ontología del Metasystem Design
-Cada estudio realizará un _Mapa de Sistemas_, ordenando 160 conceptos presentes en la teoría de la teoría MSD en un esquema en formato digital con versión física en tamaño A1. Para ordenar los términos correctamente es imprescindible completar las lecturas.
-
-- [x] **Mapa de Sistemas v1** (digital)
-- [x] **Mapa de Sistemas v2** (digital)
-- [x] **Mapa de Sistemas v3** (digital)
-	- [x] Versión impresa en tamaño A1
-
-### MURAL: Seguimiento del proyecto
-Durante el transcurso de la asignatura cada estudio mantendrá actualizado un Mural con la versión digital escaneada y actualizada de cada una de las fichas que completemos en formato físico. Este funcionará como versión digital de la memoria, permitiendo hacer un seguimiento de las entregas.
-
-- [x] Mantenimiento del MURAL del estudio
-
-### Carpeta del estudio
-Se puede entregar en formato físico, digital o _phygital_.
-
-- [x] **Declaración de integrantes y roles**
-- [x] **Rúbricas de evaluación** → Para la comprobación de tareas
-- [/] **Bitácora** → Documenta todos los avances, cambios y resultados.
-- [Z] **Registro de actividades** → Los miembros del estudio recogerán pruebas de asistencia a cualquier evento relacionado con el diseño en el que participen **en su tiempo libre, fuera del horario de clase** durante los meses en que se desarrolla el proyecto y enviarán por correo un informe antes del 2 de Diciembre de 2026
-- [ ] **Reporte final de [[gastos]]**
-	- [ ] Catálogo de proveedores y presupuesto
-	- [ ] Facturas y documentación de costes
 
 # Actividades complementarias
 Asistencia a eventos y participación en talleres o actividades complementarias.
@@ -141,7 +77,7 @@ Responde a al menos dos.
 El proyecto se desarrolla con conocimiento de los siguientes marcos, tratando de responder a las necesidades que cada uno plantea.
 
 #### Escenarios 2050
-El proyecto tiene en cuenta los [[Escenarios 2050]] planteados por ARUP en 2016, y es compatible con cualquiera de ellos.
+El proyecto tiene en cuenta los [[escenarios 2050]] planteados por ARUP en 2016, y es compatible con cualquiera de ellos.
 - [x] **Post-anthropocene** 
 - [x] **Humans Inc.** 
 - [x] **Greentocracy** 
@@ -149,7 +85,7 @@ El proyecto tiene en cuenta los [[Escenarios 2050]] planteados por ARUP en 2016,
 
 #### New European Bauhaus
 El proyecto responde a los principios de la [[principios NEB|Nueva Bauhaus Europea]].
-- [ ] **Beautiful**
+- [x] **Beautiful**
 - [x] **Sustainable**
 - [x] **Together**
 
@@ -468,12 +404,12 @@ Versión final de la definición de la idea de propuesta.
 
 - [x] Nombre de la propuesta
 - [x] Objetivos, área de acción y _visión utópica del sistema_
-- [/] _Concept sketch_ de sus componentes, estructura y dinámica
-- [/] Definición de la propuesta a través del sistema AEIOU
+- [x] _Concept sketch_ de sus componentes, estructura y dinámica
+- [x] Definición de la propuesta a través del sistema AEIOU
 	- [x] **Actividades**
 	- [x] **Entornos**
-	- [/] **Informaciones**
-	- [/] **Objetos**
+	- [x] **Informaciones**
+	- [x] **Objetos**
 	- [x] **Usuarios**
 
 #### _User Journey_
@@ -527,7 +463,7 @@ Plan de reutilización, reparación, actualización y asimilación del producto,
 #### Especificaciones técnicas
 
 - [ ] Presupuesto y desglose de costes
-- [ ] Listado de componentes y catálogo de [[proveedores]]
+- [ ] Listado de componentes y catálogo de [[piezas]]
 
 #### Ciclo de vida
 

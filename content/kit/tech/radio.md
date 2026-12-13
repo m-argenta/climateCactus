@@ -1,8 +1,9 @@
 ---
-date: 2026-09-15
-title: climateCactus, un estudio de diseño especulativo en Madrid
+date: 2026-12-06
+title: ¿cómo funciona una radio?
 aliases:
-  - climateCactus
+  - ¿cómo funciona una radio?
+  - radio
 description:
 image:
 lang: ES
@@ -15,3 +16,4 @@ stealth:
 draft: false
 ---
 
+_Work in progress_
