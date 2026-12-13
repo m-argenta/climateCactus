@@ -22,14 +22,10 @@ En la siguiente página se reúnen todos los requisitos del [[proyecto]], para a
 # Documentación
 Documentación de desarrollo del proyecto.
 
-### [[metasystem#Lecturas MSD|Lecturas MSD]]
-
-### [[Mapa de Sistemas]]
-
-### [[mural|MURAL: Seguimiento del proyecto]]
-
-### [[carpeta|Carpeta del estudio]]
-
+- [x] [[metasystem#Lecturas MSD|Lecturas MSD]]
+- [x] [[Mapa de Sistemas]]
+- [x] [[mural|MURAL: Seguimiento del proyecto]]
+- [x] [[carpeta|Carpeta del estudio]]
 
 # Actividades complementarias
 Asistencia a eventos y participación en talleres o actividades complementarias.
