@@ -1,5 +1,5 @@
 ---
-date: 2026-12-15
+date: 2026-12-16
 title: conclusiones del proyecto y valoración del proceso
 aliases:
   - conclusiones del proyecto
@@ -15,6 +15,6 @@ enabletoc: false
 password:
 unlisted:
 stealth:
-draft: false
+draft: true
 ---
 _Work in progress._

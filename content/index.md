@@ -3,7 +3,7 @@ date: 2026-09-12
 title: climateCactus
 aliases:
   - home
-description: climateCactus es un estudio de diseño especializado en usar el pensamiento sistémico para dar respuesta problemas derivados de la crisis climática.
+description: climateCactus es un estudio de diseño especializado en usar el pensamiento sistémico para dar respuesta problemas derivados de la crisis climática
 image:
 lang: ES
 tags:
@@ -15,7 +15,7 @@ stealth:
 draft: false
 ---
 
-<a href="/static/cactus-graph/index.html" data-router-ignore>mapa</a> / [[proyecto]] / [[studio/docs/bitacora|bitácora]]
+<a href="/static/cactus-graph/index.html" data-router-ignore>mapa</a> / [[proyecto]] / [[log|bitácora]]
 
 [[climateCactus]] es un estudio de diseño especializado en usar el pensamiento sistémico para dar respuesta problemas derivados de la crisis climática
 

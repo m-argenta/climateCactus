@@ -23,7 +23,7 @@ Este proyecto consiste en el desarrollo de un **Kit para la acción climática**
 ---
 
 #### [[climateCactus]] studio (\#5)
-[[bitacora]] / [[gastos]]
+[[log|bitácora]] / [[gastos]]
 
 
 ---
