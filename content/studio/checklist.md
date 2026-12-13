@@ -30,23 +30,9 @@ Documentación de desarrollo del proyecto.
 # Actividades complementarias
 Asistencia a eventos y participación en talleres o actividades complementarias.
 
-### The Design Challenge MSD CoLab Podcast
-
-- [x] Podcast de 3 minutos
-- [x] Guión y bibliografía
-
-### Taller de minería urbana / DfD
-
-- [x] Documentación del proceso de desmontaje
-- [x] Chequeo DFD → evaluación de componentes
-- [x] Propuesta de diseño con componentes recuperados
-- [x] Prototipado rápido
-- [x] Vídeo explicativo de su funcionamiento
-
-### Taller de costura
-Los miembros del estudio se inscribirán en el taller de costura que se organiza en la facultad de Bellas Artes y capacita a los estudiantes a usar las máquinas de coser **en su tiempo libre, fuera del horario de clase**.
-
-- [Z] **Taller de costura** → participación y acreditación
+- [x] [[podcast antropoceno|The Design Challenge MSD CoLab Podcast]]
+- [x] [[taller dfd|Taller de minería urbana / DfD]]
+- [Z] [[costura|Taller de costura]]
 
 ### Bienal Iberoamericana de Diseño
 Los miembros del estudio asistirán al taller organizado por el Foro Académico de Investigación el 4 de Noviembre de 2026 en Matadero Madrid (15:00 → 17:30 h), **durante el horario de clase**.

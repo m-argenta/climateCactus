@@ -28,3 +28,12 @@ A partir de sus componentes y otros elementos encontrados o intercambiados se pr
 El dibujo y prototipo van acompañados de un vídeo explicativo de su propósito y funcionamiento.
 
 ![[dfd-prototype-b.png]]
+
+
+---
+
+- [x] Documentación del proceso de desmontaje
+- [x] Chequeo DFD → evaluación de componentes
+- [x] Propuesta de diseño con componentes recuperados
+- [x] Prototipado rápido
+- [x] Vídeo explicativo de su funcionamiento

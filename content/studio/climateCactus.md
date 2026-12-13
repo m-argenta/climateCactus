@@ -17,3 +17,5 @@ draft: false
 [climate.cactus.design@gmail.com](mailto:climate.cactus.design@gmail.com)
 
 El **Cactus** representa la idea de **resiliencia ante el cambio climático**, que es central en cada una de nuestras propuestas.
+
+Roles de **C**oordinación, **S**ecretaría, super**V**isión, **G**estión y **P**-Comunicación → María Argenta

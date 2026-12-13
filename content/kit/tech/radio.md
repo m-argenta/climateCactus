@@ -16,4 +16,4 @@ stealth:
 draft: false
 ---
 
-_Work in progress_
+_Work in progress._

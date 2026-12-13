@@ -127,3 +127,9 @@ La creatividad, la imaginación y el diseño son más importantes que nunca, sob
 ~~_[La utopía de las normas](https://davidgraeber.org/books/the-utopia-of-rules/)_ (David Graeber, 2015)~~
 ~~_[The mushroom at the end of the world](https://en.wikipedia.org/wiki/The_Mushroom_at_the_End_of_the_World)_ (Anna Tsing, 2015)~~
 ~~Wikipedia: [cambio climático](https://es.wikipedia.org/wiki/Cambio_clim%C3%A1tico), [Antropoceno](https://es.wikipedia.org/wiki/Antropoceno)~~ 
+
+
+---
+
+- [x] Podcast de 3 minutos
+- [x] Guión y bibliografía
