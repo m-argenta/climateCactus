@@ -7,6 +7,9 @@ description:
 image:
 lang: ES
 tags:
+  - actividades
+  - input
+  - publicaciones
 cssclasses:
 enabletoc: false
 password:

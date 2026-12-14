@@ -6,13 +6,16 @@ description:
 image:
 lang: ES
 tags:
+  - desarrollo
+  - publicaciones
 cssclasses:
 enabletoc: false
 password:
-unlisted:
-stealth:
+unlisted: false
+stealth: false
 draft: false
 ---
+Este registro se corresponde con los avances detallados durante la fase de _sistema base_, justo después de seleccionar uno de los [[bocetos|bocetos]] y mucho antes de definir el [[v3_1_sistema|sistema al detalle]].
 
 Creo que la parte más importante del proyecto es, en cierto modo, no perder la perspectiva y recordar que estamos trabajando en el diseño de un sistema, no simplemente un producto. Mientras que un producto puede fallar en ciertas interacciones, el sistema puede fallar a una escala mucho mayor.
 

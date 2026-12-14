@@ -6,13 +6,16 @@ description:
 image:
 lang: ES
 tags:
+  - desarrollo
+  - publicaciones
 cssclasses:
 enabletoc: false
 password:
-unlisted:
-stealth:
+unlisted: false
+stealth: false
 draft: false
 ---
+
 Mientras que la primera versión del sistema planteaba problemas relacionados con los conocimientos sobre la radio, la interacción con radios existentes, el interés por la propuesta y las preferencias en cuanto a programación y contenidos, la segunda versión se centra en diseñar un **ideal de radio**: un producto **accesible**, de diseño y construcción **modular** y adaptable, que además sea **reparable** sin necesidad de conocimientos técnicos avanzados.
 
 Durante la primera iteración llegamos a la conclusión de que **existen problemas de usabilidad en los modelos de radio actuales**, sobre todo para usuarios jóvenes que no tienen experiencia previa con la radio.

@@ -7,11 +7,14 @@ description:
 image:
 lang: ES
 tags:
+  - desarrollo
+  - prototipado
+  - publicaciones
 cssclasses:
 enabletoc: false
 password:
-unlisted:
-stealth:
+unlisted: false
+stealth: false
 draft: false
 ---
 _Work in progress._

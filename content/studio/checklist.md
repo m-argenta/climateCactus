@@ -8,6 +8,8 @@ description:
 image:
 lang: ES
 tags:
+  - documentos
+  - publicaciones
 cssclasses:
 enabletoc: false
 password:

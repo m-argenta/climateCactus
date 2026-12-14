@@ -7,11 +7,14 @@ description:
 image:
 lang: ES
 tags:
+  - msd-workbook
+  - fichas
+  - publicaciones
 cssclasses:
 enabletoc: false
 password:
 unlisted:
-stealth:
+stealth: false
 draft: false
 ---
 

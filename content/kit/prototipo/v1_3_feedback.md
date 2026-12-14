@@ -7,11 +7,14 @@ description:
 image:
 lang: ES
 tags:
+  - desarrollo
+  - prototipado
+  - publicaciones
 cssclasses:
 enabletoc: false
 password:
-unlisted:
-stealth:
+unlisted: false
+stealth: false
 draft: false
 ---
 Esta página reúne las conclusiones de la primera iteración del diseño, tras analizar los resultados obtenidos de la primera sesión de testeo.

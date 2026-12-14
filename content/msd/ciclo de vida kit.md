@@ -7,11 +7,14 @@ description:
 image:
 lang: ES
 tags:
+  - msd-workbook
+  - fichas
+  - publicaciones
 cssclasses:
 enabletoc: false
 password:
 unlisted:
-stealth:
+stealth: false
 draft: false
 ---
 Tras el análisis de [[componentes kit|componentes y materiales]], pasamos a analizar el ciclo de vida de un kit de emergencias Decathlon Forclaz 900. Se describen las entradas, salidas, procesos unitarios, ubicación geográfica, agentes sociales implicados, servicios de los ecosistemas relacionados y métodos de transporte implicados en el ciclo de vida completo del producto, que incluye las siguientes fases:

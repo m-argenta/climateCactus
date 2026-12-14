@@ -6,6 +6,8 @@ description:
 image:
 lang: ES
 tags:
+  - marcos
+  - publicaciones
 cssclasses:
 enabletoc: false
 password:
@@ -23,7 +25,7 @@ Este proyecto consiste en el desarrollo de un **Kit para la acción climática**
 ---
 
 #### [[climateCactus]] studio (\#5)
-[[log|bitácora]] / [[gastos]]
+[[bitacora|bitácora]] / [[gastos]]
 
 
 ---

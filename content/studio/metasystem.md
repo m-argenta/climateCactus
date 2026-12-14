@@ -6,6 +6,9 @@ description:
 image:
 lang: ES
 tags:
+  - marcos
+  - input
+  - publicaciones
 cssclasses:
 enabletoc: false
 password:

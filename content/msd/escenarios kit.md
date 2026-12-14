@@ -9,11 +9,14 @@ description:
 image:
 lang: ES
 tags:
+  - msd-workbook
+  - fichas
+  - publicaciones
 cssclasses:
 enabletoc: false
 password:
-unlisted:
-stealth:
+unlisted: false
+stealth: false
 draft: false
 ---
 Tras analizar los [[componentes kit|componentes y materiales]], su [[ciclo de vida kit|ciclo de vida]], y la [[dinámica kit|dinámica y efectos]] del kit de emergencia, desarrollaremos escenarios de mejora del sistema tratando de hacerlo más sostenible, accesible y justo.

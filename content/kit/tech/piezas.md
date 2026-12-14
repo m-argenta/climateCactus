@@ -6,11 +6,14 @@ description: catálogo de proveedores y listado de piezas para un proyecto de ra
 image:
 lang: ES
 tags:
+  - desarrollo
+  - especificaciones
+  - publicaciones
 cssclasses:
 enabletoc: false
 password:
-unlisted:
-stealth:
+unlisted: false
+stealth: false
 draft: false
 ---
 

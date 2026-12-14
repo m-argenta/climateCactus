@@ -1,12 +1,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml"><url>
-    <loc>https://https:/climateCactus.margenta.art/costura</loc>
-    <lastmod>2026-10-09T22:00:00.000Z</lastmod>
-  </url><url>
     <loc>https://https:/climateCactus.margenta.art/</loc>
     <lastmod>2026-09-11T22:00:00.000Z</lastmod>
   </url><url>
+    <loc>https://https:/climateCactus.margenta.art/radioradial</loc>
+    <lastmod>2026-12-13T23:00:00.000Z</lastmod>
+  </url><url>
     <loc>https://https:/climateCactus.margenta.art/co-lab/bidimad26</loc>
     <lastmod>2026-11-03T23:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://https:/climateCactus.margenta.art/co-lab/costura</loc>
+    <lastmod>2026-10-09T22:00:00.000Z</lastmod>
   </url><url>
     <loc>https://https:/climateCactus.margenta.art/co-lab/podcast-antropoceno</loc>
     <lastmod>2026-09-21T22:00:00.000Z</lastmod>
@@ -62,11 +65,47 @@
     <loc>https://https:/climateCactus.margenta.art/studio/mural</loc>
     <lastmod>2026-09-15T22:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://https:/climateCactus.margenta.art/studio/presentaci%C3%B3n</loc>
+    <loc>https://https:/climateCactus.margenta.art/studio/presentaciooon</loc>
     <lastmod>2026-10-20T22:00:00.000Z</lastmod>
   </url><url>
     <loc>https://https:/climateCactus.margenta.art/studio/proyecto</loc>
     <lastmod>2026-09-14T22:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://https:/climateCactus.margenta.art/tags/actividades</loc>
+    <lastmod>2026-08-31T22:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://https:/climateCactus.margenta.art/tags/comentarios</loc>
+    <lastmod>2026-08-31T22:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://https:/climateCactus.margenta.art/tags/desarrollo</loc>
+    <lastmod>2026-08-31T22:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://https:/climateCactus.margenta.art/tags/documentos</loc>
+    <lastmod>2026-08-31T22:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://https:/climateCactus.margenta.art/tags/especificaciones</loc>
+    <lastmod>2026-08-31T22:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://https:/climateCactus.margenta.art/tags/fichas</loc>
+    <lastmod>2026-08-31T22:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://https:/climateCactus.margenta.art/tags/input</loc>
+    <lastmod>2026-08-31T22:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://https:/climateCactus.margenta.art/tags/marcos</loc>
+    <lastmod>2026-08-31T22:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://https:/climateCactus.margenta.art/tags/msd-tools</loc>
+    <lastmod>2026-08-31T22:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://https:/climateCactus.margenta.art/tags/msd-workbook</loc>
+    <lastmod>2026-08-31T22:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://https:/climateCactus.margenta.art/tags/presentaciones</loc>
+    <lastmod>2026-08-31T22:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://https:/climateCactus.margenta.art/tags/publicaciones</loc>
+    <lastmod>2026-08-31T22:00:00.000Z</lastmod>
   </url><url>
     <loc>https://https:/climateCactus.margenta.art/kit/data/bocetos</loc>
     <lastmod>2026-11-08T23:00:00.000Z</lastmod>
@@ -116,8 +155,14 @@
     <loc>https://https:/climateCactus.margenta.art/kit/prototipo/v2_3_feedback</loc>
     <lastmod>2026-12-07T23:00:00.000Z</lastmod>
   </url><url>
-    <loc>https://https:/climateCactus.margenta.art/kit/prototipo/v3_1_sistema</loc>
-    <lastmod>2026-12-12T23:00:00.000Z</lastmod>
+    <loc>https://https:/climateCactus.margenta.art/studio/folder/bitacora</loc>
+    <lastmod>2026-09-12T22:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://https:/climateCactus.margenta.art/studio/folder/carpeta</loc>
+    <lastmod>2026-09-14T22:00:00.000Z</lastmod>
+  </url><url>
+    <loc>https://https:/climateCactus.margenta.art/studio/folder/gastos</loc>
+    <lastmod>2026-09-13T22:00:00.000Z</lastmod>
   </url><url>
     <loc>https://https:/climateCactus.margenta.art/kit/tech/piezas</loc>
     <lastmod>2026-09-13T22:00:00.000Z</lastmod>
@@ -126,32 +171,44 @@
     <lastmod>2026-12-05T23:00:00.000Z</lastmod>
   </url><url>
     <loc>https://https:/climateCactus.margenta.art/co-lab/</loc>
-    <lastmod>2026-12-13T23:32:55.379Z</lastmod>
+    <lastmod>2026-12-14T06:00:25.017Z</lastmod>
   </url><url>
     <loc>https://https:/climateCactus.margenta.art/info/</loc>
-    <lastmod>2026-12-13T23:32:55.379Z</lastmod>
+    <lastmod>2026-12-14T06:00:25.017Z</lastmod>
   </url><url>
     <loc>https://https:/climateCactus.margenta.art/msd/</loc>
-    <lastmod>2026-12-13T23:32:55.379Z</lastmod>
+    <lastmod>2026-12-14T06:00:25.017Z</lastmod>
   </url><url>
     <loc>https://https:/climateCactus.margenta.art/studio/</loc>
-    <lastmod>2026-12-13T23:32:55.379Z</lastmod>
+    <lastmod>2026-12-14T06:00:25.017Z</lastmod>
   </url><url>
     <loc>https://https:/climateCactus.margenta.art/kit/data/</loc>
-    <lastmod>2026-12-13T23:32:55.379Z</lastmod>
+    <lastmod>2026-12-14T06:00:25.017Z</lastmod>
   </url><url>
     <loc>https://https:/climateCactus.margenta.art/kit/</loc>
-    <lastmod>2026-12-13T23:32:55.379Z</lastmod>
+    <lastmod>2026-12-14T06:00:25.017Z</lastmod>
   </url><url>
     <loc>https://https:/climateCactus.margenta.art/kit/input/</loc>
-    <lastmod>2026-12-13T23:32:55.379Z</lastmod>
+    <lastmod>2026-12-14T06:00:25.017Z</lastmod>
   </url><url>
     <loc>https://https:/climateCactus.margenta.art/kit/prototipo/</loc>
-    <lastmod>2026-12-13T23:32:55.379Z</lastmod>
+    <lastmod>2026-12-14T06:00:25.017Z</lastmod>
+  </url><url>
+    <loc>https://https:/climateCactus.margenta.art/studio/folder/</loc>
+    <lastmod>2026-12-14T06:00:25.017Z</lastmod>
   </url><url>
     <loc>https://https:/climateCactus.margenta.art/kit/tech/</loc>
-    <lastmod>2026-12-13T23:32:55.379Z</lastmod>
+    <lastmod>2026-12-14T06:00:25.017Z</lastmod>
+  </url><url>
+    <loc>https://https:/climateCactus.margenta.art/tags/nonews</loc>
+    <lastmod>2026-12-14T06:00:25.017Z</lastmod>
+  </url><url>
+    <loc>https://https:/climateCactus.margenta.art/tags/msd</loc>
+    <lastmod>2026-12-14T06:00:25.017Z</lastmod>
+  </url><url>
+    <loc>https://https:/climateCactus.margenta.art/tags/prototipado</loc>
+    <lastmod>2026-12-14T06:00:25.017Z</lastmod>
   </url><url>
     <loc>https://https:/climateCactus.margenta.art/tags/</loc>
-    <lastmod>2026-12-13T23:32:55.379Z</lastmod>
+    <lastmod>2026-12-14T06:00:25.017Z</lastmod>
   </url></urlset>

@@ -8,13 +8,17 @@ description:
 image:
 lang: ES
 tags:
+  - desarrollo
+  - publicaciones
 cssclasses:
 enabletoc: false
 password:
-unlisted:
-stealth:
-draft: false
+unlisted: false
+stealth: false
+draft: true
 ---
+Este registro se corresponde con los avances detallados durante la fase de _diseño al detalle_.
+
 _Work in progress._
 
 ---

@@ -6,6 +6,9 @@ description:
 image:
 lang: ES
 tags:
+  - comentarios
+  - input
+  - publicaciones
 cssclasses:
 enabletoc: false
 password:

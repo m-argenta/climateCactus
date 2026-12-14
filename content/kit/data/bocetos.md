@@ -9,11 +9,15 @@ description:
 image:
 lang: ES
 tags:
+  - publicaciones
+  - msd-tools
+  - fichas
+  - desarrollo
 cssclasses:
 enabletoc: false
 password:
-unlisted:
-stealth:
+unlisted: false
+stealth: false
 draft: false
 ---
 

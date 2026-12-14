@@ -6,6 +6,76 @@ article input[type="checkbox"].checkbox-toggle {
   cursor: default;
 }
 
+// Normal-looking tables
+
+article .table-container {
+  border-radius: 0; // no radius in table CONTAINER
+  overflow-x: auto; // guarantees horizontal scroll for extra wide tables
+  margin-left: 0; margin-right: 0;
+}
+
+article .table-container > table {
+	margin-left: 0; margin-right: 0;
+  // margin: 0 auto; // ACTIVATE TO PLACE ALL TABLES CENTERED (SOME OF THEM LOOK WEIRD AF)
+  padding: 0; // removed 1.5rem inset -> frame wraps closer to content
+  width: auto; // depends on content
+  max-width: 110%; // 100 to never overflow column, more can also be ok for extra wide tables
+  border-collapse: separate; // needed for rounded corners
+  border-spacing: 0;
+  border: 1px solid var(--lightgray);  // outer frame
+  border-radius: 10px; // rounding radius -> same as some pictures
+  overflow: hidden; // trim the inner cell borders so they follow the curve
+
+  tr { border: none; } // kill base tr borders -> cell borders draw the grid
+
+	// styling for the top row -> it isn't special, just like the rest
+  th,
+  td { 
+    font-family: var(--bodyFont); // first row doesn't have title font
+    text-align: left; // default, but just in case 
+    padding: 0.4rem 0.7rem; // same as every other row
+    border: none;  
+    border-right: 1px solid var(--lightgray);
+    border-bottom: 1px solid var(--lightgray);
+  }
+
+	// header row is regular by default
+  th {
+    font-weight: normal; 
+  }
+
+	// inner grid -> only right + bottom borders (so lines never double up)
+  th,
+  td { 
+    border-right: 1px solid var(--lightgray);
+    border-bottom: 1px solid var(--lightgray);
+  }
+
+	// table's own right border closes the frame
+  th:last-child,
+  td:last-child {
+    border-right: none; 
+  }
+
+	// table's own bottom border closes the frame
+  tbody tr:last-child th,
+  tbody tr:last-child td {
+    border-bottom: none;  
+  }
+
+	// manual **bold** isn't overriden
+  th strong,
+  td strong {
+    font-weight: bold;
+  }
+  th,
+  td {
+    // min-width: 75px; // DEFAULT BEHAVIOUR -> table cells have a min width of 75px
+    min-width: 0; // squeeeze
+  }
+}
+
+
 // Spacing between headers and first line of text
 article h1,
 article h2,
@@ -272,8 +342,125 @@ article li[data-task="/"] > input[type="checkbox"]:checked {
 .page article li:has(> input[type="checkbox"]) a:hover {
   text-decoration: underline;
 }
-
 // --------------------------------------------------- CUSTOM CHECKBOXES
+
+// CUSTOM TAG PAGES
+.page-listing .section-li .meta {
+  font-size: 0.8em;
+}
+.page-listing .section-li .tags {
+  display: none;
+}
+.page-listing .section-li .desc h2,
+.page-listing .section-li .desc h3 {
+  font-family: var(--bodyFont);
+  font-weight: normal;
+  font-size: 1.05em;
+  margin-bottom: 0.15rem;
+}
+.page-listing .section-li .page-desc {
+  font-size: 0.9em;
+  font-style: normal;
+  opacity: 0.85;
+  margin: 0;
+}
+// and no tags in recents either
+.section-li .tags { // tag pages and folder pages
+  display: none;
+}
+.recent-li .tags { // recents
+  display: none;
+}
+
+// custom CARDS for TAGS at HOME
+:root {
+  --task-unchecked: #881f57;
+  --task-rejected: 	#60204c;
+  --task-done:     	#596b19;
+  --task-partial:  	#a66f06; 
+  --task-mark:     	#f6f5f1; 
+}
+
+.cardBox { 
+	display: grid; 
+	grid-template-columns: repeat(3, 1fr); 
+	gap: 1rem;
+	margin-bottom: 1rem;
+}
+
+.promoBox { 
+	display: grid; 
+	grid-template-columns: repeat(1, 1fr); 
+	gap: 1rem;
+	margin-bottom: 1rem;
+}
+
+.cardCard {
+  display: block;
+  background-color: #596b19;
+  font-family: var(--bodyFont);
+  color: var(--task-mark);
+  text-decoration: none;
+  border-radius: 10px;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+  padding: 12px 12px 12px 12px;
+  min-height: 100px;
+
+  .cardTitle {
+    margin: 0 0 0rem;
+    font-family: var(--bodyFont);
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: var(--task-mark);
+    opacity: 0.85;
+  }
+
+  .cardDescription {
+    margin: 0;
+    font-size: 0.85rem;
+    font-weight: 300;
+    opacity: 0.7;
+    line-height: 0.7rem;
+  }
+
+  &:hover {
+    border-color: var(--gray);
+    transform: translateY(-2px);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--gray);
+    outline-offset: 2px;
+  }
+}
+
+// COLORFUL CARDS
+#proCard { background-color: #267d92; } // Proyecto
+#bitCard { background-color: #881f57; } // Bitácora
+#pubCard { background-color: #596b19; } // Publicaciones
+#cliCard { background-color: #596b19; } // climateCactus
+#docCard { background-color: #267d92; } // Documentos
+#mapCard { background-color: #881f57; } // Mapa
+#desCard { background-color: #881f57; } // Desarrollo
+#ficCard { background-color: #596b19; } // Fichas
+#marCard { background-color: #267d92; } // Marcos
+#radCard { background-color: #ab490c; } // RADIO
+#lisCard { background-color: #213aa0; } // Checklist
+
+#radCard {
+	min-height: 200px;
+}
+
+#lisCard {
+  min-height: 80px;
+}
+
+
+@media (max-width: 1200px) {
+  .cardBox { grid-template-columns: repeat(2, 1fr); gap: 0.65rem; }}
+@media (max-width: 450px) {
+  .cardBox { grid-template-columns: 1fr; }}
+
 
 body:has(article.nodeGraphPage) .graph { display: none !important; }
 body:has(article.homeStyle) .content-meta { display: none; }

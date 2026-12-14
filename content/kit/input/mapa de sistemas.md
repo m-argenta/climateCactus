@@ -8,6 +8,10 @@ description: organización gráfica de conceptos presentes en el metasistema
 image:
 lang: ES
 tags:
+  - actividades
+  - input
+  - msd
+  - publicaciones
 cssclasses: nodeGraphPage
 enabletoc: false
 password:

@@ -8,11 +8,14 @@ description:
 image:
 lang: ES
 tags:
+  - msd-workbook
+  - fichas
+  - publicaciones
 cssclasses:
 enabletoc: false
 password:
 unlisted:
-stealth:
+stealth: false
 draft: false
 ---
 Tras analizar los [[componentes kit|componentes y materiales]] y el [[ciclo de vida kit|ciclo de vida]] de un kit de emergencias Decathlon Forclaz 900, esta semana analizaremos la dinámica del sistema: los efectos, comportamientos y patrones que surgen a raíz de cada una de las fases del ciclo de vida.

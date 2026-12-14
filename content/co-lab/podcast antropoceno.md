@@ -7,6 +7,8 @@ description:
 image:
 lang: ES
 tags:
+  - publicaciones
+  - actividades
 cssclasses:
   - epipodcast
 enabletoc: false
