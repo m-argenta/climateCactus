@@ -1,0 +1,201 @@
+<!doctype html>
+
+<!-- Universidad Complutense de Madrid
+-------- Grado en Diseño
+------------ Diseño Integral
+---------------- María Argenta
+-------------------- 2026-12-14 ----->
+
+<!-- Preview with Vite (from project folder)
+---- npm run dev -->
+
+<head>
+  <meta charset="utf-8">
+  <title>Radio Radial</title>
+  <meta name="description" content="">
+  <meta name="author" content="María Argenta 2026">
+  <link rel="stylesheet" href="style/default.css">
+  <link rel="icon" href="style/favicon.svg">
+
+<style>
+
+  @import url(https://fonts.bunny.net/css?family=chivo:400);
+  * { 
+    padding:  0; margin:  0; 
+    font-family: 'Chivo', sans-serif; 
+    font-size: 0.95em; line-height: 1.1em; }
+
+  .mainFrame {
+    display: flex;
+    position: fixed;
+    background: mintcream;
+    height: 90vh; margin-top: 5vh;
+    width: 90vw; margin-left: 5vw;
+    border-radius: 15px;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+  }
+
+  #radioCase {
+    display: block;
+    position: relative;
+    padding: 2px;
+    margin: 1px;
+    /* Readable text */
+    color: white;
+    text-align: center;
+    transition: transform 0.3s ease;
+    justify-content: left;
+    align-items: left;
+    overflow: visible;
+    background: orange; opacity: 1;
+    width: 700px; height: 500px;
+    border-radius: 20px;
+  }
+
+  .component {
+    background: purple; opacity: 0.5;
+    /* Baseline sizes */
+    min-width:  30px; min-height: 30px;
+    max-width:  700px; max-height: 500px;
+    border-radius: 10px;
+    /* Default display */
+    display: block;
+    position: relative;
+    padding: 2px;
+    margin: 1px;
+    /* Readable text */
+    color: white;
+    text-align: center;
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: translateY(-10px);
+    }
+  }
+
+  #batteryBox { 
+    background: black; opacity: 0.7;
+    width:  fit-content; height:  fit-content;
+    padding:  8px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+
+    top: 240px; left: 80px;
+  }
+
+  #battery1, #battery2, #battery3 {
+    background: yellow; opacity: 0.6; color: black;
+    width:  55px; height:  200px;
+  }
+
+  #radioIC {
+    background-color: green; opacity: 0.5;
+    width: 200px; height: 330px;
+    bottom: 100px; left: 110px;
+  }
+
+  #powerIC {
+    background-color: green; opacity: 0.5;
+    width: 200px; height: 170px;
+    bottom: 260px;
+  }
+
+  #usbC {
+    background-color: brown; opacity: 0.4;
+    width: 100px; height: 50px;
+    bottom: 330px; left: -20px;
+  }
+
+  #speaker {
+    background-color: brown; opacity: 0.4;
+    width: 350px; height: 350px;
+    bottom: 680px; left: 320px;
+  }
+
+  #batteryR {
+    background-color: yellow; opacity: 0.6; color: black;
+    width: 330px; height: 70px;
+    bottom: 730px; left: 330px;
+  }
+
+  #solarPanel {
+    width: 500px; min-height:0; height: 15px;
+    bottom: 1230px; left: 100px;
+  }
+
+  #buttonTune {
+    background-color: brown; opacity: 0.4;
+    width: 630px; height: 50px;
+    bottom: 1210px; left: 30px;
+  }
+
+  #buttonPower {
+    background-color: red; opacity: 0.4;
+    width: 90px; height: 90px;
+    bottom: 1175px; left: 85px;
+  }
+
+  #buttonEco {
+    background-color: brown; opacity: 0.4;
+    width: 100px; height: 80px;
+    bottom: 1080px; left: -20px;
+  }
+
+  #buttonBand {
+    background-color: brown; opacity: 0.4;
+    width: 90px; height: 90px;
+    bottom: 1355px; left: 195px;
+  }
+
+  #buttonVolume {
+    background-color: brown; opacity: 0.4;
+    width: 80px; height: 100px;
+    bottom: 1455px; left: -20px;
+  }
+
+  #fmAntenna {
+    background-color: brown; opacity: 0.4;
+    width: 650px; min-height: 0; height: 15px;
+    bottom: 1710px; left: 15px;
+  }
+
+  #amAntenna {
+    background-color: brown; opacity: 0.4;
+    width: 70px; height: 280px;
+    bottom: 1575px; left: 615px;
+  }
+
+</style>
+
+</head>
+<body>
+  <div class="mainFrame">
+    <div id="radioCase">
+      <div class="component" id="batteryBox">
+        <div class="component" id="battery1">Battery</div>
+        <div class="component" id="battery2">Battery</div>
+        <div class="component" id="battery3">Battery</div>
+      </div>
+      <div class="component" id="radioIC">Radio IC</div>
+      <div class="component" id="powerIC">Power IC</div>
+      <div class="component" id="usbC">USB-C</div> 
+      <div class="component" id="speaker">Speaker</div>
+      <div class="component" id="batteryR">Rechargeable Battery</div> 
+      <div class="component" id="solarPanel">Solar Panel</div> 
+      <div class="component" id="buttonTune">Frequency Slider</div> 
+      <div class="component" id="buttonPower">ON/OFF Switch</div>
+      <div class="component" id="buttonEco">Power Mode Switch</div>
+      <div class="component" id="buttonBand">AM/FM Switch</div>
+      <div class="component" id="buttonVolume">Volume</div>
+      <div class="component" id="fmAntenna">FM Antenna</div>
+      <div class="component" id="amAntenna">AM Antenna</div>
+    </div>
+  </div>
+</body>
+</html>
+
+
