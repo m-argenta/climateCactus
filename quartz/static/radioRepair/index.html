@@ -23,7 +23,14 @@
   * { 
     padding:  0; margin:  0; 
     font-family: 'Chivo', sans-serif; 
-    font-size: 0.95em; line-height: 1.1em; }
+    font-size: 0.95em; line-height: 1.18em; }
+
+  p {
+    margin-left: 5px;
+    margin-right: 5px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+  }
 
   .mainFrame {
     display: flex;
@@ -60,22 +67,24 @@
     max-width:  700px; max-height: 500px;
     border-radius: 10px;
     /* Default display */
-    display: block;
+    display: flex;
     position: relative;
     padding: 2px;
     margin: 1px;
     /* Readable text */
     color: white;
-    text-align: center;
-    transition: transform 0.3s ease;
-
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease, opacity 0.3s ease-out;
     &:hover {
-      transform: translateY(-10px);
+      transform: translateY(-15px);
     }
   }
 
+
   #batteryBox { 
-    background: black; opacity: 0.7;
+    z-index: 50;
+    background: purple; opacity: 0.45;
     width:  fit-content; height:  fit-content;
     padding:  8px;
 
@@ -87,114 +96,186 @@
   }
 
   #battery1, #battery2, #battery3 {
-    background: yellow; opacity: 0.6; color: black;
+    align-items: flex-start;
+    z-index: 60;
+    background: yellow; opacity: 0.7; color: black;
     width:  55px; height:  200px;
   }
 
   #radioIC {
-    background-color: green; opacity: 0.5;
+    z-index: 40; align-items: flex-start;
+    background-color: teal; opacity: 0.8;
     width: 200px; height: 330px;
     bottom: 100px; left: 110px;
   }
 
   #powerIC {
-    background-color: green; opacity: 0.5;
+    z-index: 70;
+    align-items: margin-right;
+    background-color: purple; opacity: 0.7;
     width: 200px; height: 170px;
     bottom: 260px;
   }
 
   #usbC {
-    background-color: brown; opacity: 0.4;
+    z-index: 80;
+    background-color: purple; opacity: 0.7;
     width: 100px; height: 50px;
     bottom: 330px; left: -20px;
   }
 
   #speaker {
-    background-color: brown; opacity: 0.4;
+    z-index: 10;
+    background-color: brown; opacity: 0.6;
     width: 350px; height: 350px;
     bottom: 680px; left: 320px;
   }
 
   #batteryR {
-    background-color: yellow; opacity: 0.6; color: black;
+    z-index: 60;
+    background-color: yellow; opacity: 0.7; color: black;
     width: 330px; height: 70px;
     bottom: 730px; left: 330px;
   }
 
   #solarPanel {
+    z-index: 90;
+    background-color:  yellow; opacity: 0.7; color: black;
     width: 500px; min-height:0; height: 15px;
     bottom: 1230px; left: 100px;
   }
 
   #buttonTune {
-    background-color: brown; opacity: 0.4;
+    z-index: 60;
+    background-color: teal; opacity: 0.8;
     width: 630px; height: 50px;
     bottom: 1210px; left: 30px;
   }
 
   #buttonPower {
-    background-color: red; opacity: 0.4;
+    z-index: 60; place-items: end;
+    background-color: purple; opacity: 0.4;
     width: 90px; height: 90px;
     bottom: 1175px; left: 85px;
   }
 
   #buttonEco {
-    background-color: brown; opacity: 0.4;
+    z-index: 80;
+    background-color: purple; opacity: 0.7;
     width: 100px; height: 80px;
     bottom: 1080px; left: -20px;
   }
 
   #buttonBand {
-    background-color: brown; opacity: 0.4;
+    z-index: 60; place-items: end;
+    background-color: teal; opacity: 0.6;
     width: 90px; height: 90px;
     bottom: 1355px; left: 195px;
   }
 
   #buttonVolume {
-    background-color: brown; opacity: 0.4;
+    z-index: 70;
+    background-color: brown; opacity: 0.6;
     width: 80px; height: 100px;
     bottom: 1455px; left: -20px;
   }
 
   #fmAntenna {
-    background-color: brown; opacity: 0.4;
+    z-index: 80;
+    background-color: teal; opacity: 0.8;
     width: 650px; min-height: 0; height: 15px;
     bottom: 1710px; left: 15px;
   }
 
   #amAntenna {
-    background-color: brown; opacity: 0.4;
+    z-index: 50;
+    background-color: teal; opacity: 0.8;
     width: 70px; height: 280px;
     bottom: 1575px; left: 615px;
   }
 
 </style>
-
 </head>
+
 <body>
-  <div class="mainFrame">
-    <div id="radioCase">
-      <div class="component" id="batteryBox">
-        <div class="component" id="battery1">Battery</div>
-        <div class="component" id="battery2">Battery</div>
-        <div class="component" id="battery3">Battery</div>
+
+  <div class="mainFrame">                               <!-- espacio de trabajo -->
+    <div id="radioCase">                                <!-- dentro de la radio -->
+
+      <div class="component" id="batteryBox">           <!-- cajetín de pilas -->
+        
+        <div class="component" id="battery1"><p>
+          Batería AA
+        </p></div>
+
+        <div class="component" id="battery2"><p>
+          Batería AA
+        </p></div>
+
+        <div class="component" id="battery3"><p>
+          Batería AA
+        </p></div>
+
       </div>
-      <div class="component" id="radioIC">Radio IC</div>
-      <div class="component" id="powerIC">Power IC</div>
-      <div class="component" id="usbC">USB-C</div> 
-      <div class="component" id="speaker">Speaker</div>
-      <div class="component" id="batteryR">Rechargeable Battery</div> 
-      <div class="component" id="solarPanel">Solar Panel</div> 
-      <div class="component" id="buttonTune">Frequency Slider</div> 
-      <div class="component" id="buttonPower">ON/OFF Switch</div>
-      <div class="component" id="buttonEco">Power Mode Switch</div>
-      <div class="component" id="buttonBand">AM/FM Switch</div>
-      <div class="component" id="buttonVolume">Volume</div>
-      <div class="component" id="fmAntenna">FM Antenna</div>
-      <div class="component" id="amAntenna">AM Antenna</div>
-    </div>
-  </div>
+
+      <div class="component" id="radioIC"><p>            <!-- circuitos integrados -->
+        IC Recepción de Radio
+      </p></div>
+
+      <div class="component" id="powerIC"><p>
+        IC Gestión Energética
+      </p></div>
+
+      <div class="component" id="usbC"><p>               <!-- otros componentes -->
+        USB-C
+      </p></div>
+
+      <div class="component" id="speaker"><p>
+        Altavoz
+      </p></div>
+
+      <div class="component" id="batteryR"><p>
+        Batería Recargable
+      </p></div>
+
+      <div class="component" id="solarPanel"><p>
+        Panel Solar
+      </p></div>
+
+      <div class="component" id="buttonTune"><p>         <!-- botones -->
+        Modulador Radiofrecuencia
+      </p></div>
+
+      <div class="component" id="buttonPower"><p>
+        Interruptor ON/OFF
+      </p></div>
+
+      <div class="component" id="buttonEco"><p>
+        Interruptor ECO/Pilas
+      </p></div>
+
+      <div class="component" id="buttonBand"><p>
+        Interruptor AM/FM
+      </p></div>
+
+      <div class="component" id="buttonVolume"><p>
+        Modulador Volumen
+      </p></div>
+
+      <div class="component" id="fmAntenna"><p>          <!-- antenas-->
+        Antena Telescópica FM
+      </p></div>
+
+      <div class="component" id="amAntenna"><p>
+        Antena Ferrita AM
+      </p></div>
+
+    </div>                                            <!-- fuera de la radio-->
+
+  </div>                                              <!-- fuera del marco de trabajo -->
+
 </body>
+
 </html>
 
 
