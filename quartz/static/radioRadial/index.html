@@ -1,0 +1,106 @@
+<!doctype html>
+
+<!-- Universidad Complutense de Madrid
+-------- Grado en Diseño
+------------ Diseño Integral
+---------------- María Argenta
+-------------------- 2026-12-14 ----->
+
+<!-- Preview with Vite (from project folder)
+---- npm run dev -->
+
+<head>
+  <meta charset="utf-8">
+  <title>Radio Radial</title>
+  <meta name="description" content="">
+  <meta name="author" content="María Argenta 2026">
+
+<style>
+
+	/* STYLE: GENERAL PARAMETERS FOR ANIMATED LOGO */
+	.radioArt {
+		position: inline;
+		display: block;
+		width: 100%;
+		height: 700px;
+		margin-top: 20px;
+		margin-bottom: 30px;
+		min-width: 350px; 
+		z-index: 10;
+		scale:0.8;
+
+		& img {     
+			position: absolute;
+			display: block;
+			place-items: center;
+			width: auto; height: auto;
+	}	}
+
+	/* STYLE: PER-SVG ADJUSTMENTS FOR ANIMATED LOGO */
+	.radioArtLogo img {     
+		z-index: 90; 
+		scale: 75%; 
+		margin-top: 30%;
+	}
+	.radioArtRLogo img {    
+		z-index: 80; 
+		scale: 0.10; 
+		margin-top: 35%; 	
+	}
+	.radioArtDrops img {    
+		z-index: 70; 
+		scale: 65%; 
+		margin-top: 15%;	
+	}
+	.radioArtBG img {       
+		z-index: 60; 
+		scale: 80%; 		
+	}
+
+	/* STYLE -> ANIMATION: FLOATING GENTLY */
+	.float img { animation: float 6s ease-in-out infinite; }
+	@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); }}
+	.delayFloat img { animation: float 6s ease-in-out infinite; animation-delay: -2s; }
+	@keyframes delayFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); }}
+	.moreDelayFloat img { animation: float 6s ease-in-out infinite; animation-delay: -4s; }
+	@keyframes moreDelayFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); }}
+
+	/* STYLE -> ANIMATION: SLOW SPIN */
+	img.spin { animation: spin 20s linear infinite; }
+	@keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); }}
+
+	/* STYLE -> ANIMATION: RESPECT REDUCED MOTION PREFERENCES */
+	@media (prefers-reduced-motion: reduce) { 
+  		body:has(article.nothing) .float, 
+  		body:has(article.nothing) .delayFloat, 
+  		body:has(article.nothing) .moreDelayFloat, 
+  		body:has(article.nothing) img.spin { animation: none; }
+	}
+
+</style>
+</head>
+
+<body>
+
+	<div class="radioArt">
+
+		<div class="radioArtLogo"><div class="float">
+			<img src="/static/radioArt/laRadialLogo.svg" alt="La Radial">
+		</div></div>
+
+		<div class="radioArtRLogo"><div class="delayFloat">
+			<img src="/static/radioArt/RLogo.svg" alt="">
+		</div></div>
+
+		<div class="radioArtDrops"><div class="moreDelayFloat">
+			<img class="spin" src="/static/radioArt/radioDrops.svg" alt="">
+		</div></div>
+
+		<div class="radioArtBG"><div class="moreDelayFloat">
+			<img class="spin" src="/static/radioArt/radioBG.svg" alt="">
+		</div></div>
+
+	</div>
+
+</body>
+</html>

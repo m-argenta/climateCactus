@@ -26,9 +26,17 @@ draft: false
 <div class="radioArtBG"><div class="moreDelayFloat"><img class="spin" src="/static/radioArt/radioBG.svg" alt=""></div></div>
 </div>
 
+<div class="animatedLogo">
+	<iframe
+		src="https://climateCactus.margenta.art/static/radioRadial"
+		title="Radio Radial"
+		loading="lazy">
+	</iframe>
+</div>
+
 <div class="radioRepair">
 	<iframe
-		src="/static/radioRepair/index.html"
+		src="https://climateCactus.margenta.art/static/radioRepair/"
 		title="Radio Radial"
 		loading="lazy"
 		style="
