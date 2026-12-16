@@ -135,6 +135,7 @@ En el siguiente esquema se muestran las relaciones entre componentes. El número
 	</img>
 	</a>
 </div><br>
+
 ## Reparación
 
 
@@ -152,12 +153,12 @@ En el siguiente esquema se muestran las relaciones entre componentes. El número
 			margin-left: 0;
 			margin-right: 0;
 			width: 100%;
-			height: 900px;
+			height: 600px;
 			border: none;
 			border-radius: 15px;
 			box-sizing: border-box;
-			transform: scale(1);
-			zoom: 1;
+			transform: scale(1.3);
+			zoom: 2;
 		">
 	</iframe>
 	</a>
