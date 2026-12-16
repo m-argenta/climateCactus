@@ -40,6 +40,62 @@ draft: false
 	</iframe>
 </div><br>
 
+## Prototipado
+
+### Radio cerrada
+
+<div class="radioModel">
+	<a href="https://climateCactus.margenta.art/static/model_1/">
+	<iframe
+		src="https://climateCactus.margenta.art/static/model_1/"
+		title="Radio Radial"
+		loading="lazy"
+		style="
+			display: block;
+			position: relative;
+			margin-top: 0px;
+			margin-bottom: 0px;
+			margin-left: 0;
+			margin-right: 0;
+			width: 100%;
+			height: 900px;
+			border: none;
+			border-radius: 15px;
+			box-sizing: border-box;
+			transform: scale(1.3);
+			zoom: 0.7;
+		">
+	</iframe>
+	</a>
+</div><br>
+
+### Radio abierta
+
+<div class="radioModel">
+	<a href="https://climateCactus.margenta.art/static/model_2/">
+	<iframe
+		src="https://climateCactus.margenta.art/static/model_2/"
+		title="Radio Radial"
+		loading="lazy"
+		style="
+			display: block;
+			position: relative;
+			margin-top: 0px;
+			margin-bottom: 0px;
+			margin-left: 0;
+			margin-right: 0;
+			width: 100%;
+			height: 900px;
+			border: none;
+			border-radius: 15px;
+			box-sizing: border-box;
+			transform: scale(1.3);
+			zoom: 0.7;
+		">
+	</iframe>
+	</a>
+</div><br>
+
 ## Identificación de componentes
 En el siguiente esquema interactivo puedes ver todas las piezas que tiene la radio, junto a su tamaño y disposición aproximadas para que puedas encontrarlas dentro de la radio con facilidad. El código de color aporta contexto sobre su función. Si la página no se muestra correctamente puedes hacer click sobre ella para ampliarla.
 
