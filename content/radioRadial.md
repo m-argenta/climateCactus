@@ -63,8 +63,8 @@ draft: false
 			border: none;
 			border-radius: 15px;
 			box-sizing: border-box;
-			transform: scale(0.8);
-			zoom: 0.5;
+			transform: scale(1);
+			zoom: 1;
 		">
 	</iframe>
 	</a>
