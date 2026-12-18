@@ -1,8 +1,7 @@
 ---
-date: 2026-12-15
-title: "Radio Radial: panel de comunicación"
+date: 2026-12-12
+title: desarrollo de la identidad visual del proyecto
 aliases:
-  - panel de comunicación
 description:
 image:
 lang: ES
